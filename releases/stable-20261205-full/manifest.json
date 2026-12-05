@@ -1,0 +1,4002 @@
+{
+  "version": "stable-20261205-full",
+  "source": "production",
+  "scope": "complete deployed application source and built-in static assets",
+  "excluded": [
+    "secrets and environment/runtime credentials",
+    "databases, sessions, studio state and logs",
+    "dependencies in node_modules (use package-lock.json)",
+    "user uploads, avatars, community photos, courseware and recordings",
+    "historical backups and release archives"
+  ],
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size": 12734,
+      "sha256": "0704adae83fb9cf8b58d9fde7aaeb5889b64b85333ec6792d94835658237dc0f"
+    },
+    {
+      "path": "CNAME",
+      "size": 18,
+      "sha256": "9fc1a462524dbbdd6ddef4750a6d7ab4f73c6885184d6dc5cb4780aa2c024211"
+    },
+    {
+      "path": "README.md",
+      "size": 13,
+      "sha256": "fa7a696e6ce27cb001d7a3f961735c8cbad102529bbedb9ae6c09f127fbd2b39"
+    },
+    {
+      "path": "VERSION",
+      "size": 7,
+      "sha256": "06c53dd4f22b2e0038ca2bb9af32cc1ab7e69898d99cc3bfa22bd965f21aac8f"
+    },
+    {
+      "path": "admin-login.ejs",
+      "size": 3323,
+      "sha256": "4fa42404b9f84f81ad9521c5eca7a453b1dc3e695eb90f5cb1f00f5db8116815"
+    },
+    {
+      "path": "apple-touch-icon-round.png",
+      "size": 9696,
+      "sha256": "00eb1100d3caa5abdc944934b7790cf4ceec7c7a1285cbd3df0bd98d0e52e155"
+    },
+    {
+      "path": "apple-touch-icon-teal.png",
+      "size": 6037,
+      "sha256": "0806316393fe4700e0c42c95db5734cc7e7614fd8781c45263de1bc17b8a78c7"
+    },
+    {
+      "path": "apple-touch-icon-v13.png",
+      "size": 6037,
+      "sha256": "0806316393fe4700e0c42c95db5734cc7e7614fd8781c45263de1bc17b8a78c7"
+    },
+    {
+      "path": "apple-touch-icon-v14.png",
+      "size": 6037,
+      "sha256": "0806316393fe4700e0c42c95db5734cc7e7614fd8781c45263de1bc17b8a78c7"
+    },
+    {
+      "path": "apple-touch-icon-v15.png",
+      "size": 6037,
+      "sha256": "0806316393fe4700e0c42c95db5734cc7e7614fd8781c45263de1bc17b8a78c7"
+    },
+    {
+      "path": "apple-touch-icon-v16.png",
+      "size": 6037,
+      "sha256": "0806316393fe4700e0c42c95db5734cc7e7614fd8781c45263de1bc17b8a78c7"
+    },
+    {
+      "path": "apple-touch-icon-v17.png",
+      "size": 6037,
+      "sha256": "0806316393fe4700e0c42c95db5734cc7e7614fd8781c45263de1bc17b8a78c7"
+    },
+    {
+      "path": "apple-touch-icon-v18.png",
+      "size": 6037,
+      "sha256": "0806316393fe4700e0c42c95db5734cc7e7614fd8781c45263de1bc17b8a78c7"
+    },
+    {
+      "path": "apple-touch-icon.png",
+      "size": 9696,
+      "sha256": "00eb1100d3caa5abdc944934b7790cf4ceec7c7a1285cbd3df0bd98d0e52e155"
+    },
+    {
+      "path": "c1.html",
+      "size": 9402,
+      "sha256": "b580c0527645470d979e9bbd74ce753e6145a2e604654ce313a856be6049ca09"
+    },
+    {
+      "path": "content/past-papers/shaanxi-2025.json",
+      "size": 855245,
+      "sha256": "0958759e2b3198a51b72cbc48ad61b2a559a934d2e86bdada72c5e6b90ba645a"
+    },
+    {
+      "path": "css/backend.css",
+      "size": 57023,
+      "sha256": "1faa6e8d477002160fb53a8bf83fada6d044a5fcba148a337e1f88800b34b64b"
+    },
+    {
+      "path": "css/style.css",
+      "size": 38588,
+      "sha256": "10886aad455f244076589a523edd185af4e84a81abdd2612acc42842a3d2d170"
+    },
+    {
+      "path": "css/teacher-backend.css",
+      "size": 21306,
+      "sha256": "7d9a7003d3428b86c9e80649a3646372da07860dfc54daf657e98ab0b8763aed"
+    },
+    {
+      "path": "css/teacher-liu.svg",
+      "size": 1659,
+      "sha256": "d572ede77942348dbc5a057b48f005c8fcb196d6963db65e2dd25186360e3c5d"
+    },
+    {
+      "path": "css/teacher.css",
+      "size": 45717,
+      "sha256": "8e3b1f1f3e5f4db90b0079f8e2a2613bc38b58a214d3588674b04631aa4609ba"
+    },
+    {
+      "path": "data/ad-config.json",
+      "size": 762,
+      "sha256": "d2ede6cb1d1267a2942df89467c54a77cfc31a3b58f6ae4832e6c31a92fcc6d5"
+    },
+    {
+      "path": "data/ad-home-config.json",
+      "size": 436,
+      "sha256": "b9b94e4b51058d1a6a66725d669b085224e75c883f5a237bf81f071029eccb3f"
+    },
+    {
+      "path": "data/admission.json",
+      "size": 4518,
+      "sha256": "34767bd2aee43d6317217114a78d61fcd57ff81261f0a5f0df09e78d7639d240"
+    },
+    {
+      "path": "data/courses.json",
+      "size": 11522,
+      "sha256": "42419df24d7e993e42e61dc8d9b87d5a3d40fcf4b4f02baebea696ff2b813c90"
+    },
+    {
+      "path": "data/prep-admissions-shaanxi-2026.json",
+      "size": 453891,
+      "sha256": "5ec2e26921e7765dfef7755c0fbcfe9b1e48fd3e89bf04e400544ef721af03e0"
+    },
+    {
+      "path": "data/prep-shaanxi-2026.json",
+      "size": 105755,
+      "sha256": "09011b2703f38a0f83c8b103d4a64253e2f8300cce985a0eba083b511eb614dc"
+    },
+    {
+      "path": "data/prep-shandong-2026.json",
+      "size": 4792681,
+      "sha256": "578aef734b3adec9c083a78bf2c8c492f1b9812894a57e2b65b6eb53092b99d8"
+    },
+    {
+      "path": "data/questions.json",
+      "size": 2046,
+      "sha256": "acbb8a3d95248d87aeb423fff8327be9408f336f9fcaa8c07c275b151f0c463f"
+    },
+    {
+      "path": "data/schedule.json",
+      "size": 9955,
+      "sha256": "74001d527775456c14fd1f53606352e469eaef242856e97ef2ce659f8d977bf2"
+    },
+    {
+      "path": "data/syllabus.json",
+      "size": 1794,
+      "sha256": "3e72d5db27b9c6b44bef333b50d298a912df1b8f0f2b2e7d090e1f3ea2ba4644"
+    },
+    {
+      "path": "data/vocabulary/ECDICT-LICENSE",
+      "size": 1063,
+      "sha256": "f8552dd246f61a4e064569eae6194a01c6b3d63b03bf27c6ca863593c549ed0f"
+    },
+    {
+      "path": "data/vocabulary/foundation.json",
+      "size": 12484,
+      "sha256": "1e4e85b4f954bcb200ce64a6b4a5680059ecc9b62386c76d72ed2f2d29e87869"
+    },
+    {
+      "path": "data/vocabulary/paper-dictionary.json",
+      "size": 470278,
+      "sha256": "ba7a76db31847aeaeeaa9ca2d354997909a580b2013aba00b0c1f51e216c1907"
+    },
+    {
+      "path": "db/index.js",
+      "size": 47701,
+      "sha256": "b6e1ba13c2900bf85bdfeae275668677c7309365cc085f38fa2ad0eabbe79810"
+    },
+    {
+      "path": "db/replay-storage.js",
+      "size": 1445,
+      "sha256": "2ded0f67d3863aa814efd9505f61f6112fdd44d2f1558ab73cc931693bcf977a"
+    },
+    {
+      "path": "db/schema.sql",
+      "size": 6107,
+      "sha256": "02a5d9513ea4fdff94aa5fa2b8469011a4db9cad47af3717b9583dc6787d3822"
+    },
+    {
+      "path": "favicon-16-round.png",
+      "size": 523,
+      "sha256": "f972c80ec349fb6ce5fe6344f68aa92d89c1c0665cc8ed9405ce566f678f61b6"
+    },
+    {
+      "path": "favicon-16-teal.png",
+      "size": 523,
+      "sha256": "f972c80ec349fb6ce5fe6344f68aa92d89c1c0665cc8ed9405ce566f678f61b6"
+    },
+    {
+      "path": "favicon-16-v13.png",
+      "size": 523,
+      "sha256": "f972c80ec349fb6ce5fe6344f68aa92d89c1c0665cc8ed9405ce566f678f61b6"
+    },
+    {
+      "path": "favicon-16-v14.png",
+      "size": 523,
+      "sha256": "f972c80ec349fb6ce5fe6344f68aa92d89c1c0665cc8ed9405ce566f678f61b6"
+    },
+    {
+      "path": "favicon-16-v15.png",
+      "size": 523,
+      "sha256": "f972c80ec349fb6ce5fe6344f68aa92d89c1c0665cc8ed9405ce566f678f61b6"
+    },
+    {
+      "path": "favicon-16-v16.png",
+      "size": 523,
+      "sha256": "f972c80ec349fb6ce5fe6344f68aa92d89c1c0665cc8ed9405ce566f678f61b6"
+    },
+    {
+      "path": "favicon-16-v17.png",
+      "size": 523,
+      "sha256": "f972c80ec349fb6ce5fe6344f68aa92d89c1c0665cc8ed9405ce566f678f61b6"
+    },
+    {
+      "path": "favicon-16-v18.png",
+      "size": 523,
+      "sha256": "f972c80ec349fb6ce5fe6344f68aa92d89c1c0665cc8ed9405ce566f678f61b6"
+    },
+    {
+      "path": "favicon-16.png",
+      "size": 732,
+      "sha256": "196f5036c95b239ea2c7c86f79807b6f8205c34d5a9497428669fa95faed1c84"
+    },
+    {
+      "path": "favicon-192-round.png",
+      "size": 6400,
+      "sha256": "0410438997fc34539bcff5b5303b663ac8469591c8004ddbd2c429cedcc236e7"
+    },
+    {
+      "path": "favicon-192-teal.png",
+      "size": 6400,
+      "sha256": "0410438997fc34539bcff5b5303b663ac8469591c8004ddbd2c429cedcc236e7"
+    },
+    {
+      "path": "favicon-192-v13.png",
+      "size": 6400,
+      "sha256": "0410438997fc34539bcff5b5303b663ac8469591c8004ddbd2c429cedcc236e7"
+    },
+    {
+      "path": "favicon-192-v14.png",
+      "size": 6400,
+      "sha256": "0410438997fc34539bcff5b5303b663ac8469591c8004ddbd2c429cedcc236e7"
+    },
+    {
+      "path": "favicon-192-v15.png",
+      "size": 6400,
+      "sha256": "0410438997fc34539bcff5b5303b663ac8469591c8004ddbd2c429cedcc236e7"
+    },
+    {
+      "path": "favicon-192-v16.png",
+      "size": 6400,
+      "sha256": "0410438997fc34539bcff5b5303b663ac8469591c8004ddbd2c429cedcc236e7"
+    },
+    {
+      "path": "favicon-192-v17.png",
+      "size": 6400,
+      "sha256": "0410438997fc34539bcff5b5303b663ac8469591c8004ddbd2c429cedcc236e7"
+    },
+    {
+      "path": "favicon-192-v18.png",
+      "size": 6400,
+      "sha256": "0410438997fc34539bcff5b5303b663ac8469591c8004ddbd2c429cedcc236e7"
+    },
+    {
+      "path": "favicon-192.png",
+      "size": 10434,
+      "sha256": "9da6d152b85ab41ed617784ea219ad05f63df66f09a00965a15ff64d4a0c1dbe"
+    },
+    {
+      "path": "favicon-32-round.png",
+      "size": 1030,
+      "sha256": "58c348c31ad782bf0a46b03920034b5916ad8490f1316dec320bb2da4285dc75"
+    },
+    {
+      "path": "favicon-32-teal.png",
+      "size": 1030,
+      "sha256": "58c348c31ad782bf0a46b03920034b5916ad8490f1316dec320bb2da4285dc75"
+    },
+    {
+      "path": "favicon-32-v13.png",
+      "size": 1030,
+      "sha256": "58c348c31ad782bf0a46b03920034b5916ad8490f1316dec320bb2da4285dc75"
+    },
+    {
+      "path": "favicon-32-v14.png",
+      "size": 1030,
+      "sha256": "58c348c31ad782bf0a46b03920034b5916ad8490f1316dec320bb2da4285dc75"
+    },
+    {
+      "path": "favicon-32-v15.png",
+      "size": 1030,
+      "sha256": "58c348c31ad782bf0a46b03920034b5916ad8490f1316dec320bb2da4285dc75"
+    },
+    {
+      "path": "favicon-32-v16.png",
+      "size": 523,
+      "sha256": "f972c80ec349fb6ce5fe6344f68aa92d89c1c0665cc8ed9405ce566f678f61b6"
+    },
+    {
+      "path": "favicon-32-v17.png",
+      "size": 1030,
+      "sha256": "58c348c31ad782bf0a46b03920034b5916ad8490f1316dec320bb2da4285dc75"
+    },
+    {
+      "path": "favicon-32-v18.png",
+      "size": 1030,
+      "sha256": "58c348c31ad782bf0a46b03920034b5916ad8490f1316dec320bb2da4285dc75"
+    },
+    {
+      "path": "favicon-32.png",
+      "size": 1498,
+      "sha256": "fd6beb27b9db0a528ab4129045d9f9f6afb7fd8e52c29d9fd6eaee59ccfeb777"
+    },
+    {
+      "path": "favicon-classic-teal-v3.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-classic-teal-v4.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-confirmed-v6.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-green-v9.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-red-v8.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-round.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-rounded-teal.svg",
+      "size": 1322,
+      "sha256": "a6eebb4902d01e7a7cf449d70d3547d0ccb3bd251a7c47b95188aaa080582d4a"
+    },
+    {
+      "path": "favicon-teal-gold-v5.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-teal.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-thicker-v7.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v10.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v13.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v14.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v15.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v16.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v17.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v18.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v5.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v6.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v7.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v8.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon-v9.ico",
+      "size": 32038,
+      "sha256": "33f35c13041e57a084939c62108a352b718b75cca5d3758a28060c4d2b20026c"
+    },
+    {
+      "path": "favicon.ico",
+      "size": 7969,
+      "sha256": "0f8c48ecd4da5d8727ec99df1e460fb3e81e0a32779e44d26b3f11851d6d0abd"
+    },
+    {
+      "path": "favicon.svg",
+      "size": 1342,
+      "sha256": "1a458da89d6c34d0f5232220b0051ee700dacb6c0d429f04ce435cba8b091832"
+    },
+    {
+      "path": "index.js",
+      "size": 34490,
+      "sha256": "3ee55e88c559d5c453bc4928141dfd9e00b0787e4eab60c86ef02d593c5b83ee"
+    },
+    {
+      "path": "js/admin-form-dialog.js",
+      "size": 4219,
+      "sha256": "6fa702f1ed62b67a4597480fd07fc1eb959007bfff9ff0aeebd278d44cf68d32"
+    },
+    {
+      "path": "js/admin-navigation.js",
+      "size": 17339,
+      "sha256": "cd4338b18734fcab5e19c2cc533017a2c63e915a35ba369c41d0af0c97e34e4a"
+    },
+    {
+      "path": "js/admin-shell.js",
+      "size": 1699,
+      "sha256": "f73a2f2e0796322fe032b23e00bb7647dc637b3a16d152522682d3da313b0bb5"
+    },
+    {
+      "path": "js/auth-feedback.js",
+      "size": 2781,
+      "sha256": "9596b213e1f53464640bf53a9762bf3230a095c69c76a92ad645f1cd86816545"
+    },
+    {
+      "path": "js/business-dashboard.js",
+      "size": 3226,
+      "sha256": "4905c939b46c340cd121d8f3efa7d8587fc15cbc287693033f744b42d5bee7db"
+    },
+    {
+      "path": "js/campaign-carousel.js",
+      "size": 2792,
+      "sha256": "e59e039010c6bf3313d71d0007b29637420473c6cf3cfef2729d1a1918a2a94e"
+    },
+    {
+      "path": "js/classroom-chat.js",
+      "size": 2018,
+      "sha256": "f02296a79dc04bfecd459574e956a5e0d92ee096ca017e3dcb83da049ee3d005"
+    },
+    {
+      "path": "js/community-growth.js",
+      "size": 15738,
+      "sha256": "2afc6716d0dde5e9503c5164bb9460bb5fd46ccdf22a347d618f92207e73c68a"
+    },
+    {
+      "path": "js/community-photo-editor.js",
+      "size": 3633,
+      "sha256": "053797032dd4973be79cf1dadf1e0cff742ee2f0df02e27a62596b6c7e71e8ef"
+    },
+    {
+      "path": "js/community-shared.js",
+      "size": 5201,
+      "sha256": "6702b36e308981ec98b86e1bbf51527e5773134d4dab6065b658d83c432173b0"
+    },
+    {
+      "path": "js/community-shell.js",
+      "size": 5993,
+      "sha256": "37ed8320f16908286f2a06989a4f598362d19fabd730d387e19f23699c87bf09"
+    },
+    {
+      "path": "js/community-social.js",
+      "size": 35194,
+      "sha256": "3a22f2865570b4cb6a36959b75a2dc63c19923159520fd8dae0e9e5364c276db"
+    },
+    {
+      "path": "js/community-studio.js",
+      "size": 45425,
+      "sha256": "6e50f44f58b5fa5632f125d295188b923943a490f29fed0f3f1dca6ab7c2cd67"
+    },
+    {
+      "path": "js/course-entry.js",
+      "size": 4129,
+      "sha256": "ccbc0ba4ca9f36676ec82232090ff29e627552f02268e2dc681ebe394675c68e"
+    },
+    {
+      "path": "js/date-text-input.js",
+      "size": 2894,
+      "sha256": "8f659d5ee487d733d73c141c59c18aa7f46bb15942270355ec49c202c6d4f8b1"
+    },
+    {
+      "path": "js/dialog-frame.js",
+      "size": 1710,
+      "sha256": "9099051d5680418380e98c746c4af9b75288d71627498fd68b6dd94898b8ee7b"
+    },
+    {
+      "path": "js/dialog-standard.js",
+      "size": 3449,
+      "sha256": "16d17030573e9f2b3fe037b3c0adb379a7c3e0a6f87bfe742a1e687b11e4d64a"
+    },
+    {
+      "path": "js/learning-activity.js",
+      "size": 3952,
+      "sha256": "0b4191ba574f7f114e21dca24fe821e79b249cecef24c0524d529e106210d3a6"
+    },
+    {
+      "path": "js/lesson-progress.js",
+      "size": 2056,
+      "sha256": "21848def7b60b2dbffdc02d42ea731fd1c7ae134bc10f750223824d85312128f"
+    },
+    {
+      "path": "js/live-learning-progress.js",
+      "size": 851,
+      "sha256": "e7765ed8a05fea1238edadb26e257f30bfe42bbc4d0c54be4508311bdb66ec9b"
+    },
+    {
+      "path": "js/live-playback-gate.js",
+      "size": 2935,
+      "sha256": "d75afc993b835bfa971718b33a8f13e866136ac890a9a4ba770da9bc1f452e8d"
+    },
+    {
+      "path": "js/live-replay-layout.js",
+      "size": 1211,
+      "sha256": "cdf9f4ec738c51b907733447b206d2cd8f457f803b1e34ff2fb1ea98306b7dc4"
+    },
+    {
+      "path": "js/main.js",
+      "size": 46298,
+      "sha256": "883341367b7ad3e5891a7152864c904aacba0b4943ee699570c5e7d9d4fe142e"
+    },
+    {
+      "path": "js/page-audio.js",
+      "size": 2820,
+      "sha256": "819c49e2a2a1facffdaddbe453be44a1571d2e8cb22ef3438ef1d024a7647405"
+    },
+    {
+      "path": "js/paper-native-layout.js",
+      "size": 256258,
+      "sha256": "c2fe54d8a468eaa985d164d9fb7dfa492c0d95af1dfebda65bdbfb5fd646849c"
+    },
+    {
+      "path": "js/paper-selection-kind.js",
+      "size": 1382,
+      "sha256": "4018bb79645dbcf72c3aa3cb0103d5815ccc1986da32c5eb1cc8741e8050213b"
+    },
+    {
+      "path": "js/past-paper-annotations.js",
+      "size": 22785,
+      "sha256": "9b12d39591baa0e92e42dcc2077e6a37fb641a61f587426afe7370403106cdef"
+    },
+    {
+      "path": "js/past-paper-studio.js",
+      "size": 45173,
+      "sha256": "972fc9e95eee4cd8f446fb5475002796c780d5e8231ae9802fd8ae54ce934ab3"
+    },
+    {
+      "path": "js/past-paper-study.js",
+      "size": 21217,
+      "sha256": "ac019c44015226350bc674062cbf99968d1877f53997bd97128b60dc2436c8c0"
+    },
+    {
+      "path": "js/playback-keyboard.js",
+      "size": 1435,
+      "sha256": "5fc5d35d4bbdcf944086e63b4f001766fb6ab66f70fd300591412d0ffaa43923"
+    },
+    {
+      "path": "js/player-layout.js",
+      "size": 2106,
+      "sha256": "10da62df0259a89f609198249f99e6d1a039d64b339336d5100372259e1b1aae"
+    },
+    {
+      "path": "js/player-theme.js",
+      "size": 2653,
+      "sha256": "9037000c49bd239dcac9668543ad107b16f1d9790c37ab1e03475b9db73738f3"
+    },
+    {
+      "path": "js/practice-studio.js",
+      "size": 44746,
+      "sha256": "b5ca8e37deaba43616f5bf0ac00a3e86af16d1c51cc93636dd27a7393f666dd1"
+    },
+    {
+      "path": "js/province-content-admin.js",
+      "size": 1095,
+      "sha256": "1573a5df40c9ff9a147d7440f4566383cdbcf24de1775778904908a478365ef8"
+    },
+    {
+      "path": "js/province-data.js",
+      "size": 14591,
+      "sha256": "bb34108de57e0c2f867ab9be2c0f8441f25be3db1885aebdea184ef9ca9e4c30"
+    },
+    {
+      "path": "js/province-resource-panels.js",
+      "size": 3976,
+      "sha256": "3d261f3d8c80141edf6143e46ce10b68160193d2f6a76d220e2694a2bafd314e"
+    },
+    {
+      "path": "js/replay-chat-timeline.js",
+      "size": 875,
+      "sha256": "151eae3b5e2d2887470496847d660a143806c6cb3aaad009c2a0ab1637d484a6"
+    },
+    {
+      "path": "js/replay-controls.js",
+      "size": 2971,
+      "sha256": "884daa1dbc8091ad792f39b41ddf71107b039e867da2eb5aa211b5e4f3da2231"
+    },
+    {
+      "path": "js/replay-layout.js",
+      "size": 1542,
+      "sha256": "35ad6fd227b0bef19a6b5f68bb1f243109e79261f62093b4287976547ff4e31f"
+    },
+    {
+      "path": "js/replay-media.js",
+      "size": 8883,
+      "sha256": "ee684983ac49a4ca1f23a1a75ed650eecdf2bfb47cf0f803d0703ed4a1751837"
+    },
+    {
+      "path": "js/replay-sliders.js",
+      "size": 2642,
+      "sha256": "2be866834c7d62d4ae31e1fa0e3ea9a2d7fda3ec15448e33251583da6bb972bf"
+    },
+    {
+      "path": "js/resource-preview.js",
+      "size": 13311,
+      "sha256": "4cd4c94e08f32a665e7b5ed823d9e9b3c5d2deb78f39af85b17ccfcade89e0ce"
+    },
+    {
+      "path": "js/shipping-regions.js",
+      "size": 137752,
+      "sha256": "278c3cbed3bf5dffae22d4772fcf820bb471a4244f958f6a22bec16d16b01464"
+    },
+    {
+      "path": "js/site-feedback.js",
+      "size": 1273,
+      "sha256": "37331c1adef2ffa765f4e27d5d319bab63ebf1e9e3fb301f6b89d84524db6e2e"
+    },
+    {
+      "path": "js/site-live-tools.js",
+      "size": 1346,
+      "sha256": "36fbde63754c9a8802f2a3a4b0fb42dabf99fc79afe16c9d7f68cb8ecd8e1958"
+    },
+    {
+      "path": "js/student-account.js",
+      "size": 11360,
+      "sha256": "436cf719d2cf1775120fc8c8306bf23b6f713252cc1170057ab8176793b07985"
+    },
+    {
+      "path": "js/student-home-layout.js",
+      "size": 13538,
+      "sha256": "2f32ce27bc549e4440cfafe77b96a31bb2d8eff3b7d10d450766fa137b97e914"
+    },
+    {
+      "path": "js/student-orders.js",
+      "size": 11701,
+      "sha256": "37f4927ae5845177a033ac2bdee1276bfc28a26b83e8cf8953f163022ed34d86"
+    },
+    {
+      "path": "js/student-password-reset.js",
+      "size": 8255,
+      "sha256": "f21a21e11755735adff331717680e1c8c956a525a0407f11d7cc0417bfbe55af"
+    },
+    {
+      "path": "js/student-sms-login.js",
+      "size": 3885,
+      "sha256": "eb2ffc44450b1ff0076faaea019a92268b090c8eb40fb02093c2349e3b605e33"
+    },
+    {
+      "path": "js/student-study-choice.js",
+      "size": 2091,
+      "sha256": "e577d60d8e19fe82601fbfa805a0eee41655899698222ecd06111c808fb82c23"
+    },
+    {
+      "path": "js/student-study-sync.js",
+      "size": 78,
+      "sha256": "2c608bebb69c4af38787dc02fc7dbfd868afcbd6fab19fc8937544f70bb6771e"
+    },
+    {
+      "path": "js/student-timetable.js",
+      "size": 3224,
+      "sha256": "2bec92db5af80137ed06ebb6247f595ac8b77c56c3c4e245aad27ea59cc45f21"
+    },
+    {
+      "path": "js/student-workbench.js",
+      "size": 2268,
+      "sha256": "4609683ed2a64f706529329098c8c1352f7333bea00384b75e55aecb16879d6f"
+    },
+    {
+      "path": "js/study-resources.js",
+      "size": 2913,
+      "sha256": "395ec6d2700f3f8fc66dfb1c241a0e512d4b5a0a2436027dac8ad871451e08cf"
+    },
+    {
+      "path": "js/support-chat.js",
+      "size": 4803,
+      "sha256": "6983265d9b974c14720dd5d4712fe336973d9cfb92e35e0d4cc38a61e5cffae3"
+    },
+    {
+      "path": "js/teacher-catalog.js",
+      "size": 4035,
+      "sha256": "0c9abaedc4bb3b1f4d8487161d7ae0945d90ac7c844ed45f121242f7f42acd4e"
+    },
+    {
+      "path": "js/teacher-chen-female.svg",
+      "size": 1772,
+      "sha256": "a38240ee5cd5149195b595e2e134245f773eb0117e13f000b7d98f6edbf6f7fc"
+    },
+    {
+      "path": "js/teacher-liu.svg",
+      "size": 1722,
+      "sha256": "f02c3fdbfe6fb43be269060ab73f0a0db8934eeb06ec90495ea0b711c67ad057"
+    },
+    {
+      "path": "js/teacher-navigation.js",
+      "size": 23492,
+      "sha256": "66779b0366ccbdc912f895c6438c172c4ab2976fe1ccee1c6f8207328b4c3743"
+    },
+    {
+      "path": "js/teacher-reschedule.js",
+      "size": 2328,
+      "sha256": "3edcb3f68b0c2c1b16a78a0da19b5b6478c9bbfc8dd1f6be1e467d7608b0d468"
+    },
+    {
+      "path": "js/teacher-studio-layout.js",
+      "size": 1430,
+      "sha256": "638d790e88235b6bcef1f11d18a5ffbc8908d4f9a221bf527b986e7ee9deffae"
+    },
+    {
+      "path": "js/teacher-table-scroll.js",
+      "size": 2196,
+      "sha256": "fc398ac3f549a10888991d410827b5f8de6f141c0cbe6f5799fddb514caa06f9"
+    },
+    {
+      "path": "js/teacher-toolbar-toggle.js",
+      "size": 797,
+      "sha256": "43d4e707c6a26c27273830278d04293b4b52783fb176193a7ee565ba6f2cb640"
+    },
+    {
+      "path": "js/teaching-pointer.js",
+      "size": 891,
+      "sha256": "257c6014dc01224d22d444833758bb2a9184267a718deec26c20f0e10c8d3618"
+    },
+    {
+      "path": "js/ui-actions.js",
+      "size": 7643,
+      "sha256": "817f0cbc8f9adee6e5d76cb4ae74e08e9b99346fa434ee18ee57dd8d7ecbd63a"
+    },
+    {
+      "path": "js/vendor/pdfjs/README.md",
+      "size": 218,
+      "sha256": "bea228f95c1f5c85bc453c1dfd70cef47940b32bf0d2cc28959ddc9097f9d13e"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/78-EUC-H.bcmap",
+      "size": 2404,
+      "sha256": "d92a261336dc18b8c03a46eb4d462382d33f4338fa195d303256b2031434c874"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/78-EUC-V.bcmap",
+      "size": 173,
+      "sha256": "61670bebc4e4827b67230c054fd0d820d6e30c3584d02e386804e62bbedc032a"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/78-H.bcmap",
+      "size": 2379,
+      "sha256": "ece6415b853d61e1b2560165151407d35cf16e6556932b85a13ea75276b77402"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/78-RKSJ-H.bcmap",
+      "size": 2398,
+      "sha256": "696b1f973c97623496703809eaaa5f9b40696c77540057413f4b826a08edfa7b"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/78-RKSJ-V.bcmap",
+      "size": 173,
+      "sha256": "53cb6d560ab377da48cf65d6dcacb0bdb31f13fab7066c580de38c12a73a7ff9"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/78-V.bcmap",
+      "size": 169,
+      "sha256": "289000f02fd34872b6975503217f33abae6bee676e7d28f640473a67c8db1712"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/78ms-RKSJ-H.bcmap",
+      "size": 2651,
+      "sha256": "a2442595218f5f8bd8e1b42188e368587d876cfe0cc4cd87196f077c878f72e2"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/78ms-RKSJ-V.bcmap",
+      "size": 290,
+      "sha256": "f8ddceba96bfd9d3740bd1789ee30d1f47c78371520a8084f71f7df58f19be0b"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/83pv-RKSJ-H.bcmap",
+      "size": 905,
+      "sha256": "44040051ec818fe09b9703472bea72efd2759d5eeb5ff0d77c718d6bb5e6d1df"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/90ms-RKSJ-H.bcmap",
+      "size": 721,
+      "sha256": "c13e043e85ff715b75bb03801e8fd0fb8f3a75e4a48496faa6baaf92b5b48ba1"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/90ms-RKSJ-V.bcmap",
+      "size": 290,
+      "sha256": "499bb916ce1adbe4289b6e5811f4dc20eb238cdc2ffad20cf26ae56716885bab"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/90msp-RKSJ-H.bcmap",
+      "size": 715,
+      "sha256": "7b8b3b8bbf821702e9a4df9f3596ce292380c8c1b0925dedadbb4e4b2d80498b"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/90msp-RKSJ-V.bcmap",
+      "size": 291,
+      "sha256": "6296c2b5c07dca8128e96d5296d621a3268803d4fa0e5812a21e52fe2802aacb"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/90pv-RKSJ-H.bcmap",
+      "size": 982,
+      "sha256": "fb5103f03d3a34547e18d316e52b6d9b26e485c662999222f84d2ba54c2e4fa8"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/90pv-RKSJ-V.bcmap",
+      "size": 260,
+      "sha256": "7bcb5ad2ba55b9662ce379e16c2d9cc2b82d621a579807353741172e4af615c2"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Add-H.bcmap",
+      "size": 2419,
+      "sha256": "a2ffab28b990998181bcca9b0e914bb2207820f100ae31d5c469444892e5ad8e"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Add-RKSJ-H.bcmap",
+      "size": 2413,
+      "sha256": "b29f4b52e2465d0485856d5e69f1ba69927deb2848d8fd328c8035583b35bb7e"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Add-RKSJ-V.bcmap",
+      "size": 287,
+      "sha256": "2aa2232c283a3f5d0997c2834a36cead0b79ce2657944cfeed08140c293460ff"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Add-V.bcmap",
+      "size": 282,
+      "sha256": "25125d3b1be64e86b2df5b3344170b45a42bcaa0b46e43a34314ef73c166e542"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-CNS1-0.bcmap",
+      "size": 317,
+      "sha256": "8c65be9d51a9f269a547dc12460707aaf4031ab67ebe8a2900f4b4cc6b3e450e"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-CNS1-1.bcmap",
+      "size": 371,
+      "sha256": "73152bc1a59cc594b414ac6068be48e5512b96ae85920c40e32a99269fdb0c04"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-CNS1-2.bcmap",
+      "size": 376,
+      "sha256": "a1b8d353bdef9584c820464e8f1c9e2013d64ebf433cba0aa831dddf515818c2"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-CNS1-3.bcmap",
+      "size": 401,
+      "sha256": "2ffc0c75c79fafde506163d3c08c390d183251009f3fbf6ae50d1167d14b9570"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-CNS1-4.bcmap",
+      "size": 405,
+      "sha256": "98a1f470c878c6b9691a4d7aef776af8ac9b55f5587c9fafa00547f3bf655716"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-CNS1-5.bcmap",
+      "size": 406,
+      "sha256": "ddd6e29955eb8cb545f2ebd09c628c3bbda5023256eda1b728f743c75fb77829"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-CNS1-6.bcmap",
+      "size": 406,
+      "sha256": "317bb2db71e0e5b7b0c47b75de1da915c2e22f65f0c0861507f9ca7ba238f8a2"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-CNS1-UCS2.bcmap",
+      "size": 41193,
+      "sha256": "e665837f2197c6bd08cd8955ad4d6932cee2398e2e328b25b00e6bfb3bd72af9"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-GB1-0.bcmap",
+      "size": 217,
+      "sha256": "8b81cce8a11d510e505704953cfa4e4ab080c1a0cab991145a3512ee433946b9"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-GB1-1.bcmap",
+      "size": 250,
+      "sha256": "0426983081788ec7202703e71f1efa4b860f75b936994236010b39d89251a81e"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-GB1-2.bcmap",
+      "size": 465,
+      "sha256": "e67b37a83b160ab3831306a71a605893b24454ee81ac9b6123bf2d3984d268d5"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-GB1-3.bcmap",
+      "size": 470,
+      "sha256": "aa299afc3e12a28726147305f191be28c7498078c8b182ece7886ac79cd99078"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-GB1-4.bcmap",
+      "size": 601,
+      "sha256": "8fbd7d74c2ddb1350c1cecce54a73fde3f5453093d4bed445283ec0033d2097f"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-GB1-5.bcmap",
+      "size": 625,
+      "sha256": "c22cb2fcff24112fa31dab2111bdc51957006576d31aad5a25e67793ac01428c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-GB1-UCS2.bcmap",
+      "size": 33974,
+      "sha256": "20507620260c0c935c35afc1e70e5888aa7125d5ec7ffc03cef1959feb2c1641"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Japan1-0.bcmap",
+      "size": 225,
+      "sha256": "464f08905236f5703b1f5cf8358767c8b18e6bcc808840d081f1de2c7ab38134"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Japan1-1.bcmap",
+      "size": 226,
+      "sha256": "4c823848722187d1ffe75ae3f5f9126ccd2d7895a05fad14c919fb119e037008"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Japan1-2.bcmap",
+      "size": 233,
+      "sha256": "7810fb808e367e70429e90a9478fe6a3fdc3e214f25c7582ce9c2da6a242315c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Japan1-3.bcmap",
+      "size": 242,
+      "sha256": "84deb1828711ad3d390c9899c38abce1bf619d65ff7bf1a326ec95acc45f08f8"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Japan1-4.bcmap",
+      "size": 337,
+      "sha256": "3f8a4f974919c2b8bae5d10175ffa2673be140481e00840542c85d48ef184067"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Japan1-5.bcmap",
+      "size": 430,
+      "sha256": "1d3ce4ff28d977f8cf37a912ae4ec811f4175c3167b1ec0b2567feec3e79e1db"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Japan1-6.bcmap",
+      "size": 485,
+      "sha256": "5609797b9401b30be72ef9645da62a87829f058c3be4b5c623383119f584b1d9"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Japan1-UCS2.bcmap",
+      "size": 40951,
+      "sha256": "66c5d0dc4964f4093e77b194023f3a0f689324028ec8330e1e1d0570bcba7c2f"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Korea1-0.bcmap",
+      "size": 241,
+      "sha256": "dfb8c3874f0e5a8c3acf597d2c12d2b63e90bc5e4f0fce990ec4c56077d80b32"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Korea1-1.bcmap",
+      "size": 386,
+      "sha256": "62f277b7b1c441c007797ae707d5c37258d029ce4661a2b911e2e1ee35e6adc1"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Korea1-2.bcmap",
+      "size": 391,
+      "sha256": "1d77068af462f96d7ad28ad7e7d43eef6423c685b479d7dc25ff5df38db0380d"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Adobe-Korea1-UCS2.bcmap",
+      "size": 23293,
+      "sha256": "857b723088be97255053562bfa41bd1075a7f7910d3bab59a0645c8bbc7060ff"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/B5-H.bcmap",
+      "size": 1086,
+      "sha256": "718ad0ffbef4c34f8f3f31292c462e519cd567a5511fc8b346c60010d64f4ef9"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/B5-V.bcmap",
+      "size": 142,
+      "sha256": "b5c37383517477620ced927b6b4ffd4f4cc6230d8051b5b46a21d6768e07f7d8"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/B5pc-H.bcmap",
+      "size": 1099,
+      "sha256": "bab6028aead1d6149400e904ab10cfd319082d826473ed4c582c8eeed920f17e"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/B5pc-V.bcmap",
+      "size": 144,
+      "sha256": "41543142b9767f3b76133899fc8453282b01ad3c653acaeea42d78c5a7d08c63"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/CNS-EUC-H.bcmap",
+      "size": 1780,
+      "sha256": "e8f89cd61e6486b948205da46499d659ed0aed949b7095fd3c8e95ffe2b0e7a9"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/CNS-EUC-V.bcmap",
+      "size": 1920,
+      "sha256": "cae422bec2ac6dbe86bf921cec942bacd2d0b733ffcca5f91b3ba14e917025a0"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/CNS1-H.bcmap",
+      "size": 706,
+      "sha256": "e8487971ab20cd16f3de3e8ac56ec994b72b658ad113f2818239dfd5108f501a"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/CNS1-V.bcmap",
+      "size": 143,
+      "sha256": "42df8076aaa7574505e7304af83a3323ec032c4177d64b1309db8c043d594a8a"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/CNS2-H.bcmap",
+      "size": 504,
+      "sha256": "bc6024d274d440f0625c69e25f37036ef6cb6689432ceaa160d3432a2a716ca7"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/CNS2-V.bcmap",
+      "size": 93,
+      "sha256": "2e4f70a8afd23a121030fc2e5b5f3816e903b11e7ba8b8c09654b31c80399c38"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/ETHK-B5-H.bcmap",
+      "size": 4426,
+      "sha256": "d2f10fa519336bc4efcc7b6deb9604b75429946b40d82e311cb3a97a1994c89a"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/ETHK-B5-V.bcmap",
+      "size": 158,
+      "sha256": "1fea3fd0d9f0f679f80505800851ef2e4131d81127e18c006938ffa2f4c8b247"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/ETen-B5-H.bcmap",
+      "size": 1125,
+      "sha256": "87ee6b3f5bfda5fe26fa35431264c7d73070d10dbbf398a75185d63ae322c18d"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/ETen-B5-V.bcmap",
+      "size": 158,
+      "sha256": "47dc0d2c21e3bde317947aec1675ceabc1d5460a60bf9c24334b8c407a17172c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/ETenms-B5-H.bcmap",
+      "size": 101,
+      "sha256": "d5f5a73da4173b7da9a3a20e16f26f9cd5d12deb1553409919e0cec6fd37fdee"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/ETenms-B5-V.bcmap",
+      "size": 172,
+      "sha256": "18252fca90f472f479af1bddd60d6ab51c8e1b55dcf6845951426504934543e0"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/EUC-H.bcmap",
+      "size": 578,
+      "sha256": "f9939cd57fccdc65c5d9f4c205fd497ebdbd283643308da5663801a8c1d9c595"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/EUC-V.bcmap",
+      "size": 170,
+      "sha256": "1283a50a706507c4436da83ede9ad7a4440be25378f2e96f6c81a430081426a3"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Ext-H.bcmap",
+      "size": 2536,
+      "sha256": "4000ed4e61a1c668ef453bbd0603cfa383defa793abd46a57ed870d7f527350b"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Ext-RKSJ-H.bcmap",
+      "size": 2542,
+      "sha256": "e0d2f0df337660e73813238dd4a725f11f0621b90f3273857db253d0e7694caa"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Ext-RKSJ-V.bcmap",
+      "size": 218,
+      "sha256": "f617a22b6d67febb187990952006c91a9f5a4db21155d268c656252d0c21985d"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Ext-V.bcmap",
+      "size": 215,
+      "sha256": "c2087fb845a9e3acea0c2922cd40e6af67e11957bec74dcd597f1285edd490ce"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GB-EUC-H.bcmap",
+      "size": 549,
+      "sha256": "928bad06fd84a48f5ba7150d7716609119fb660f2aaa73eccad81ddab9b9d203"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GB-EUC-V.bcmap",
+      "size": 179,
+      "sha256": "a9ad88ac2479da529b16dc48abc5952332e27bc355335f91df5729a587533324"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GB-H.bcmap",
+      "size": 528,
+      "sha256": "1018c777a8910b5bb46d7d54a4aee9d51ca5cff8addb2b41c969d9101cb3fd1c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GB-V.bcmap",
+      "size": 175,
+      "sha256": "0b96789143c0bbf9f1641ae7165b3456dccd14dabffcbb0bd654d5bf6f94f863"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBK-EUC-H.bcmap",
+      "size": 14692,
+      "sha256": "2103fed28650ede096a2281104a1a8a4304dae0db414342c636867522307123b"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBK-EUC-V.bcmap",
+      "size": 180,
+      "sha256": "a7fd35dd14d9dbdb955f34e6c0630618b6620dfd09d4283b2f65a65ce77fcaea"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBK2K-H.bcmap",
+      "size": 19662,
+      "sha256": "3d919ae72af16c5cc6846ec87a4326a9f125e493c59d3628429d35c2c95fe8c4"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBK2K-V.bcmap",
+      "size": 219,
+      "sha256": "b927fdfd595c07ce9158bf2ec13f4641b2e83b01c70989dadfabd6ed7c6ac2dc"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBKp-EUC-H.bcmap",
+      "size": 14686,
+      "sha256": "d15ebd8e81fb4fe8a244f1b1e877922e03500ac69eddf5001093e502430451d2"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBKp-EUC-V.bcmap",
+      "size": 181,
+      "sha256": "fdc736d46e642625dccc8ad8c59f2c69fc7db7a13f2e799c6c6b779e707bb97a"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBT-EUC-H.bcmap",
+      "size": 7290,
+      "sha256": "dc5f44e48a39f3367ae28665027d8ab1d8cedb5a9dcc5068a900acd6709f60f9"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBT-EUC-V.bcmap",
+      "size": 180,
+      "sha256": "a1ad24e63653b8aa388c18fa5e498f007564e43dde699a9f91ccb4645c999be8"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBT-H.bcmap",
+      "size": 7269,
+      "sha256": "8afda745a505763f3ff54c8126eeb48ef376ea9ed07d9f42ff9a22c5c547ec57"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBT-V.bcmap",
+      "size": 176,
+      "sha256": "cdc2ec5c3c7c7033290c9a8894878202f08674eb9b1ae7d36218430326768771"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBTpc-EUC-H.bcmap",
+      "size": 7298,
+      "sha256": "7b23e2f7bfdb6c918f567b7324bf858f398bd8cd5f268d74ece19a3c91bf4f32"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBTpc-EUC-V.bcmap",
+      "size": 182,
+      "sha256": "d7a1b13ead9ab511cf2cd01de6ce8b02aa8e8767e84895337d7a3b67f039f93b"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBpc-EUC-H.bcmap",
+      "size": 557,
+      "sha256": "3c4a4eb82f05abe51f6650985c630e180438bfdd491318f5d20d2ec29236e1c3"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/GBpc-EUC-V.bcmap",
+      "size": 181,
+      "sha256": "215bdfa2842705624b4cf4cd29b8e3c720f1e192365e0305c11030a424c84d7c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/H.bcmap",
+      "size": 553,
+      "sha256": "a0233e21047ec00b852125b243cbcf30abee511155b6d8159c24f944384bc9ee"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKdla-B5-H.bcmap",
+      "size": 2654,
+      "sha256": "5242bce18fb13ab4cc59b146a03eba36e4ce42667eeff09e10981a9d2aa4996b"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKdla-B5-V.bcmap",
+      "size": 148,
+      "sha256": "2e0537f786c0791d41a925f72bad2d4e7268aa6cbf15a1400a722672cec38e2c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKdlb-B5-H.bcmap",
+      "size": 2414,
+      "sha256": "fdc8159984bf5dbe475c0d5dfcb621ecee4dea07c38c668bd77f4c679e23b9b3"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKdlb-B5-V.bcmap",
+      "size": 148,
+      "sha256": "b249eb9dcb915ab45057c5d4d7aa55ef88d0efbb092af6bae0b2d4705d139abf"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKgccs-B5-H.bcmap",
+      "size": 2292,
+      "sha256": "ab64c7fc5e9b2e97750cc4f269b0da14fd8649e49151b7598c8df86599bac591"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKgccs-B5-V.bcmap",
+      "size": 149,
+      "sha256": "02ebdf7cdffb5395fb21091cd58a013a18ae5388922822f9dc6292ef16b98956"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKm314-B5-H.bcmap",
+      "size": 1772,
+      "sha256": "bfd8bbde6b36a9da4c1c902c74121a30d9807a7079a00eeea218be6adc223cef"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKm314-B5-V.bcmap",
+      "size": 149,
+      "sha256": "2a64a815cfb6fdd480674a868762e3d161fda17543b20c9209978559f0667164"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKm471-B5-H.bcmap",
+      "size": 2171,
+      "sha256": "49d7c037758826b5b6c0fa329c35bbf25d3943197754e72ecd30c6fb04d745e6"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKm471-B5-V.bcmap",
+      "size": 149,
+      "sha256": "be24c109e78aa4fe3c1f27d30aab3ed0741e783fa1b6b6c2719741072b54b132"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKscs-B5-H.bcmap",
+      "size": 4437,
+      "sha256": "08599378f41d96b40537adef6e6edcc4a787bc63f5accf47c026df4905a13914"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/HKscs-B5-V.bcmap",
+      "size": 159,
+      "sha256": "d073542b7dad1c4cbf01c1af5f0cd13218d1281a491956e310c55702fc8705c4"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Hankaku.bcmap",
+      "size": 132,
+      "sha256": "b454701f7aecd7856769016dfd04ca64280a060f2c67a2466d50b4395d24974e"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Hiragana.bcmap",
+      "size": 124,
+      "sha256": "2ed669394756dd9458651cd9995ab29ab691ecb7686659003306cdf22767a414"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSC-EUC-H.bcmap",
+      "size": 1848,
+      "sha256": "6784e16dbc5861c036c23d3e55f0d4ba0975a3e464da0ee8e49bcfff0be070c4"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSC-EUC-V.bcmap",
+      "size": 164,
+      "sha256": "fdb36bad85e9924823d49db374067988e024cf80fc894711f2c9178951cbbe95"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSC-H.bcmap",
+      "size": 1831,
+      "sha256": "c1f6d61f1d3304fd539a65ae72624fa567ecc3853bf52e283958a7a2515b3eee"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSC-Johab-H.bcmap",
+      "size": 16791,
+      "sha256": "939993d213f68db763bf156217c217ae23af082b91a0eacecf3d11eb4ff8ef8c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSC-Johab-V.bcmap",
+      "size": 166,
+      "sha256": "5d61967aac0e666def721e8b8d0fed8f95a879a14f2e76ce516c3d11c621e519"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSC-V.bcmap",
+      "size": 160,
+      "sha256": "d7da5afd9f1fe74816d79c9325f0139a4efb6438664ebfdf9a7aa92f3034360f"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSCms-UHC-H.bcmap",
+      "size": 2787,
+      "sha256": "5b70d8f6a4fa9e2283dc649f0ff95d906d56efbee50a20e8d2faec3a8fed078e"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSCms-UHC-HW-H.bcmap",
+      "size": 2789,
+      "sha256": "a5e6ba22aceb02fdedee11bfb9ed138463d89e85b87810b9f075b469d936f8ec"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSCms-UHC-HW-V.bcmap",
+      "size": 169,
+      "sha256": "890332a6a26880d463a12f2a6ff048bf9cf7e45077cfb1ca8815b89baa7bf411"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSCms-UHC-V.bcmap",
+      "size": 166,
+      "sha256": "1631b531c9a40c8cbe24c2317dba107362e49fa6e18af620414d627c111d570c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSCpc-EUC-H.bcmap",
+      "size": 2024,
+      "sha256": "709480682c55cedbb0124b9960d78e28febeee0df2e34607d61aac6601647ec7"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/KSCpc-EUC-V.bcmap",
+      "size": 166,
+      "sha256": "031707887d6fc2378a36cdb6775334fd7a236c3f95048d8436abf43fe26fc49d"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Katakana.bcmap",
+      "size": 100,
+      "sha256": "3b6ca6642fbf8822da00d5e58a8aa275216d5c32dbf2bd73e934197fc9fc5c53"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/NWP-H.bcmap",
+      "size": 2765,
+      "sha256": "286c6c9e335da330928a01edc3c97a3a623f1f7f3c42762b0a7dc2f651b1a78f"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/NWP-V.bcmap",
+      "size": 252,
+      "sha256": "3a75fb7b59adfb172710758c425d8ac6c93fd5360a64dd4afd5dd04e60ab4b4d"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/RKSJ-H.bcmap",
+      "size": 534,
+      "sha256": "a70de61a22a898f693f02cc011c3e3cff2e10aaa7cddb4661e456a21ae859f78"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/RKSJ-V.bcmap",
+      "size": 170,
+      "sha256": "68c1a64506471a524ea5cfc3b3a9f8f70031989a6bd95427b1351f33ccf50b06"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/Roman.bcmap",
+      "size": 96,
+      "sha256": "1c6b3ef9d9e5cb1aa329142ce9414b90f9b6d7f9182a2a9e927378dab8f0d43f"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniCNS-UCS2-H.bcmap",
+      "size": 48280,
+      "sha256": "779428116752f34e2490a1941d24e4634c71e3c22d053b811d2090ae2fb3c704"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniCNS-UCS2-V.bcmap",
+      "size": 156,
+      "sha256": "1e5cc184b850ea44abc2df8ae5674279df668e8edf5e2a1a2ea2bd77adbd280f"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniCNS-UTF16-H.bcmap",
+      "size": 50419,
+      "sha256": "32ff139b3c7b91d6ad25f994701f3ce7b242906022c418fd73e6493fc228bfe5"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniCNS-UTF16-V.bcmap",
+      "size": 156,
+      "sha256": "278eb1e68d1a236c60ef59472cf0176ee0d45f364285e76ca12419a08d46fb9a"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniCNS-UTF32-H.bcmap",
+      "size": 52679,
+      "sha256": "bf26eb67fe19ee5ba915799e80ca72408400aa8342fdf6a244a4f44de8f97336"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniCNS-UTF32-V.bcmap",
+      "size": 160,
+      "sha256": "f7da3caf83ceb1cb37936fa10700d9ba6e9c3f72c5bc9724e3ac79bff0c0179e"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniCNS-UTF8-H.bcmap",
+      "size": 53629,
+      "sha256": "2f2a742bcd1a84a148a4a518b9eed51a8f9c6ca5ed3bc5e2e41fff97de5dc2d8"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniCNS-UTF8-V.bcmap",
+      "size": 157,
+      "sha256": "b7c3f10780a8c62dd1c8ff6c30dc1e4e23b6cdc87c3a96fcd514cc98ffd3af9d"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniGB-UCS2-H.bcmap",
+      "size": 43366,
+      "sha256": "9201569b402e81ad8860650bd86350c4fa28e5dd5971f05fcacaf40f51de18ed"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniGB-UCS2-V.bcmap",
+      "size": 193,
+      "sha256": "f10282335e4d64203bc2a653a3a47d745ec76c8ae04549f4d50180c1899be216"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniGB-UTF16-H.bcmap",
+      "size": 44086,
+      "sha256": "386fd39581245c034da016a92d23f3df1117d169f996100050b264fc09a84e35"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniGB-UTF16-V.bcmap",
+      "size": 178,
+      "sha256": "0473cfbba612b92dd9918f0ff8aee9112897c48e0ffdc0eb82da3144ed8ea84a"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniGB-UTF32-H.bcmap",
+      "size": 45738,
+      "sha256": "f48a145dc4e3ed1dca1dde7111716a72306a2a4191ab05c6bae3a5c3a961cd2f"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniGB-UTF32-V.bcmap",
+      "size": 182,
+      "sha256": "106acc49b7118bdef944e32107b4f348238f3929a0a15d3b7aab7b9101535993"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniGB-UTF8-H.bcmap",
+      "size": 46837,
+      "sha256": "f217b439c80ee5fa1bc2cf6d1defcc319f8d84483d166a00ee199e05a68588df"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniGB-UTF8-V.bcmap",
+      "size": 181,
+      "sha256": "a64df947632878eacc532fa193c735c92a383b7d66e6f8374ac193af7c64fc63"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS-UCS2-H.bcmap",
+      "size": 25439,
+      "sha256": "ad2352f40870880fbf7f8ee5abadff743fbd025fbf9830b8ada472d1c5e4da0b"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS-UCS2-HW-H.bcmap",
+      "size": 119,
+      "sha256": "16e87edca954177c0881c874859d6783220925d821b5cdfb8755b61ebd93f9ce"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS-UCS2-HW-V.bcmap",
+      "size": 680,
+      "sha256": "1973457e2c0192819947e56068625b34fb9a72ecc8a476ce6d7eaae5f73e2e5c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS-UCS2-V.bcmap",
+      "size": 664,
+      "sha256": "42a133d8e2ce9dd6d2288018e01592d2bf2435b326d39b94ea0b6e6a44ac33d3"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS-UTF16-H.bcmap",
+      "size": 39443,
+      "sha256": "f6a89c5688978548c83fcee990e205bc63c74274d5c69b49032a3bd4c49a05ee"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS-UTF16-V.bcmap",
+      "size": 643,
+      "sha256": "c67126fc7c73850855186bb0d6482ac0a365057e0b58778c4ab9f234683fef53"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS-UTF32-H.bcmap",
+      "size": 40539,
+      "sha256": "96195950ce0fe24443d8eb426fa6b88534ec421d7bef9046f0b2362809cfba73"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS-UTF32-V.bcmap",
+      "size": 677,
+      "sha256": "ed4dafda402bdd19c4d5d8bf2ab41473c0f86f384552b4c7b963d6627daedeb1"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS-UTF8-H.bcmap",
+      "size": 41695,
+      "sha256": "798fb0bf06ab0788d1f6a91c2db7de581612eef03c628f10e8f7ecd8f70ab448"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS-UTF8-V.bcmap",
+      "size": 678,
+      "sha256": "1021611424f913b2df0bfdbe94bd327c04e224ec89d8e821c6501ea3d21f4265"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS2004-UTF16-H.bcmap",
+      "size": 39534,
+      "sha256": "710a32d7cb43fd6bd9dbf30da5971f8c941590f74441e208d852c2be0e74cc97"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS2004-UTF16-V.bcmap",
+      "size": 647,
+      "sha256": "3b149aff5c5707b57fb3215d1775852c8b1f413ec0f679ea628f25cf87fe098d"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS2004-UTF32-H.bcmap",
+      "size": 40630,
+      "sha256": "8d2658e18741af7937d586a57c89729a6fec0d86121197c1f8518aa58b29cdfb"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS2004-UTF32-V.bcmap",
+      "size": 681,
+      "sha256": "6dd475782f2897648a683c48b2fa015a15b8f06856760bddc8a17a63f418bacb"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS2004-UTF8-H.bcmap",
+      "size": 41779,
+      "sha256": "691c614ce432b3e62486efb54e5c84c6da5afe9b51b21253bde4758feb484183"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJIS2004-UTF8-V.bcmap",
+      "size": 682,
+      "sha256": "40a8c7ea2d46711c5f78fc9a878a7db68b1543ba5cd60ecf14f519a2deb829b7"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJISPro-UCS2-HW-V.bcmap",
+      "size": 705,
+      "sha256": "6826f94d789d7bf1960668c1c5819c34c9585c1b23152fbc19ee81c7df08524b"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJISPro-UCS2-V.bcmap",
+      "size": 689,
+      "sha256": "493de9fd1a08f7946065d8ab58f0c3c9fe489f5a0f109f2d05a3169b4bd5789f"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJISPro-UTF8-V.bcmap",
+      "size": 726,
+      "sha256": "6181d382cf736c5e09492e8be9f26f31fa25b7462253f23ab16646af432cad81"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJISX0213-UTF32-H.bcmap",
+      "size": 40517,
+      "sha256": "692044e1fb33445668632bc9fe7386805c624864be1ddeb29d65bb0c99fc630c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJISX0213-UTF32-V.bcmap",
+      "size": 684,
+      "sha256": "dd54e16ca7bffb3a886242549b2bf7d78a277087f7c60d2636f118c21a5b0646"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJISX02132004-UTF32-H.bcmap",
+      "size": 40608,
+      "sha256": "f80ea5a989be30ccda5a8804baef6d3b4b044d2b339bf8b31c671b2466171cf6"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniJISX02132004-UTF32-V.bcmap",
+      "size": 688,
+      "sha256": "94c22bd99e771c5fbe0dd8dc39850570d4db0075074aca13e272813edd7cc57f"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniKS-UCS2-H.bcmap",
+      "size": 25783,
+      "sha256": "a1081396ab4adb6f4a5b6c15f896963c244c1c9bcb65ce5616d06096a1b9811c"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniKS-UCS2-V.bcmap",
+      "size": 178,
+      "sha256": "6cab547431958fbdc1d401d06ebd4dd61a73f5509a10f974df32bcbca11a2e43"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniKS-UTF16-H.bcmap",
+      "size": 26327,
+      "sha256": "42d35b396286499dfae1737a07adb3a64500df37b426580bfb1d3ea872938519"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniKS-UTF16-V.bcmap",
+      "size": 164,
+      "sha256": "5bdb7390c80dcc136cb47d41dc7460082560969c17322ee739fe3020fb642410"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniKS-UTF32-H.bcmap",
+      "size": 26451,
+      "sha256": "3a01ec51ed1b828101351e337ffb8250abe11880032e5210f881170fed2588de"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniKS-UTF32-V.bcmap",
+      "size": 168,
+      "sha256": "dfda895eceaed081af030dbbb962b49629eea817fc3c02bae15db93d0c68acd7"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniKS-UTF8-H.bcmap",
+      "size": 27790,
+      "sha256": "3fac9c65145f72d7d42157a3b9c5ed6904632184e6a0888f2b828699afd2002f"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/UniKS-UTF8-V.bcmap",
+      "size": 169,
+      "sha256": "9ecc6cf30dd354b9778ddba163b6cc7302b087ce9f39d1ba73472d2b75ed13ca"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/V.bcmap",
+      "size": 166,
+      "sha256": "b9ad1c0c09ff14bca52f9a28a9767eb857ad0e8946e64ba14c7387a7eb69866a"
+    },
+    {
+      "path": "js/vendor/pdfjs/cmaps/WP-Symbol.bcmap",
+      "size": 179,
+      "sha256": "543923bead225732aba30976690ee89095a19628277b5863efecc2c728d5d7bf"
+    },
+    {
+      "path": "js/vendor/pdfjs/pdf.min.mjs",
+      "size": 523774,
+      "sha256": "bccc24ea711db8e44503629519904a5292d73b9daaa214bbe7cdcc282b0f4259"
+    },
+    {
+      "path": "js/vendor/pdfjs/pdf.worker.min.mjs",
+      "size": 1321307,
+      "sha256": "145d2dd3ab0c86151011dba95acfa2d5336e2accd59388ea43dbee0efddaaec6"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/FoxitDingbats.pfb",
+      "size": 29513,
+      "sha256": "845c752392b6c914fb989c75a08b7792b88f542d2499042ef2889f8c814a16ed"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/FoxitFixed.pfb",
+      "size": 17597,
+      "sha256": "b6c8fe53f134b8b6d4578cd2d544df4cee9624c4efa8d51a560fb40ea296101b"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/FoxitFixedBold.pfb",
+      "size": 18055,
+      "sha256": "f1b7159702973f54fc86254ea38bcf3712b2a736eb3a0995751e9f4bb45ad603"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/FoxitFixedBoldItalic.pfb",
+      "size": 19151,
+      "sha256": "8a000945843bd31add06aee63bf9fd41b7578b4f3242a4b7cd46349ad9d24d4d"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/FoxitFixedItalic.pfb",
+      "size": 18746,
+      "sha256": "5007faf8320fa1fcc08b8894b356ad976f60b992ba29ee5272578bbdebaf3876"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/FoxitSerif.pfb",
+      "size": 19469,
+      "sha256": "4f57d2b9d884af8f907bf22df6019b52d86cbf6214fdbd02b1ae05472a543f35"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/FoxitSerifBold.pfb",
+      "size": 19395,
+      "sha256": "0bdf4b04e964139818d51eda03d566ba999fc3ba2421b1c6c51f9dc969022e80"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/FoxitSerifBoldItalic.pfb",
+      "size": 20733,
+      "sha256": "a406cac82583bf98175cb62c87ed5e95c45fbb34eece63a10b0a13e793cb2e10"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/FoxitSerifItalic.pfb",
+      "size": 21227,
+      "sha256": "610ae0687198045c4db5d1a6650fd5e92536631706382eb8b72e38df578d0ae9"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/FoxitSymbol.pfb",
+      "size": 16729,
+      "sha256": "47967d055530e7357088a08403115425643ec2cdfd6201ba8af0fbd7116c1539"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/LiberationSans-Bold.ttf",
+      "size": 137052,
+      "sha256": "361c61b82d575c5c35fd9157fda8b0194bcfcd0d88ea8521a4fb5dd53d33dddc"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/LiberationSans-BoldItalic.ttf",
+      "size": 135124,
+      "sha256": "a224075ac17495ad0a3af3bc0a419ac0704a8b3fd1095456201fb9b095fc281d"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/LiberationSans-Italic.ttf",
+      "size": 162036,
+      "sha256": "832b4406dbef23628800d3aaad21048534ac84d7e3ad955be83b8172ed8ef512"
+    },
+    {
+      "path": "js/vendor/pdfjs/standard_fonts/LiberationSans-Regular.ttf",
+      "size": 139512,
+      "sha256": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f"
+    },
+    {
+      "path": "js/vendor/pdfjs/wasm/jbig2.wasm",
+      "size": 103671,
+      "sha256": "466f45c2a61a698152fb5400c27e56ff2ceb73dcb71fde3fc366a502308eaab0"
+    },
+    {
+      "path": "js/vendor/pdfjs/wasm/jbig2_nowasm_fallback.js",
+      "size": 152009,
+      "sha256": "68686ced624a48c42f84cdaa482ec44b72b0de4dc84a0df903af1fb7b45b5d9a"
+    },
+    {
+      "path": "js/vendor/pdfjs/wasm/openjpeg.wasm",
+      "size": 251131,
+      "sha256": "95e5002597af0824004aa57b1900fe019715db389e37640b1e58395e42f00cc5"
+    },
+    {
+      "path": "js/vendor/pdfjs/wasm/openjpeg_nowasm_fallback.js",
+      "size": 445781,
+      "sha256": "9047b34b6bc142d85e4b0aa1b08b0b9baad4c6f8b7ac87641b9e8f90eb6fd23e"
+    },
+    {
+      "path": "js/vendor/pdfjs/wasm/qcms_bg.wasm",
+      "size": 96589,
+      "sha256": "663d86126d5f5fcb1c61490f94353e2a8375660b8c5498ab3ebab5a34b08800e"
+    },
+    {
+      "path": "js/vendor/pdfjs/wasm/quickjs-eval.js",
+      "size": 6232,
+      "sha256": "fe7930418e869791ce892567dbd0bc4698152b7e550b5cefa553992c56ddc325"
+    },
+    {
+      "path": "js/vendor/pdfjs/wasm/quickjs-eval.wasm",
+      "size": 469105,
+      "sha256": "7bcacc9f22cacf7e9b23866d2a6d1639693d40c7f144e41b7c69ed37ba9cbe8f"
+    },
+    {
+      "path": "js/vocabulary-studio.js",
+      "size": 13886,
+      "sha256": "ccca3822e216dc52f1cd7b79b731263df6eb88dc85526c55cd549594c4b09f9c"
+    },
+    {
+      "path": "lib/admin-access.js",
+      "size": 6905,
+      "sha256": "8b82fde10b9c072e8431b0a86788134ec9180ef843b9de609db4489cbfa0d3fa"
+    },
+    {
+      "path": "lib/admin-navigation.js",
+      "size": 2145,
+      "sha256": "da927f28c664a1078e8e3501c27df7ba2ab522ee4689a22ae831f0484ad5c1cb"
+    },
+    {
+      "path": "lib/alipay-page.js",
+      "size": 3850,
+      "sha256": "75d8c641eb5e8d3e6925b1a9c1eed03fb18136028b72f94a83d29e6a07100c6e"
+    },
+    {
+      "path": "lib/aliyun-sms.js",
+      "size": 2639,
+      "sha256": "3b0f75ac85f491087ab44da2225b1914df4abdcfd36809f804cf913c2865268a"
+    },
+    {
+      "path": "lib/auth-agreement.js",
+      "size": 257,
+      "sha256": "2adf436d0244e4b1bbcc5a7dc5188668cfd016ced587890d2dc74c32ba2c34ad"
+    },
+    {
+      "path": "lib/auth-session.js",
+      "size": 796,
+      "sha256": "9e3c19c0f789d3a2cff4964d72c2daf7ee5fe12d21feac7e2f8da5a6e3fa4c27"
+    },
+    {
+      "path": "lib/avatar-gender.js",
+      "size": 598,
+      "sha256": "115e9b61bde9ed7ce7ba8444a386bd6db892c2ae47abee6345abc8f4b5dfa7cf"
+    },
+    {
+      "path": "lib/brand-icons.js",
+      "size": 1603,
+      "sha256": "68c2d28879c5e70741a7e4c4f8f18a6521e3a188aeff136544dc3e8bd3905444"
+    },
+    {
+      "path": "lib/business-dashboard.js",
+      "size": 3359,
+      "sha256": "276720ade067b769b68c77ba61cc9a4e99e84b2a39fc2228e2a5f2c045b7cc30"
+    },
+    {
+      "path": "lib/campaign-config.js",
+      "size": 2767,
+      "sha256": "7c8272bf5e5236e1b0bb59978dc46f5d7c77369650c6c7e7693490d318033c9c"
+    },
+    {
+      "path": "lib/community-filter.js",
+      "size": 3609,
+      "sha256": "2d2f2987365b0b51c2185be511f8a976a9e74f09565b81b6a437189c0f972db3"
+    },
+    {
+      "path": "lib/community-growth.js",
+      "size": 6549,
+      "sha256": "585a415c863d716e4bcfcf7be908d9e4446b77db2be5e9ba5c418ac895ee947d"
+    },
+    {
+      "path": "lib/community-notify.js",
+      "size": 1130,
+      "sha256": "53594213980e12793ee7dde3cf48b5d99e8891daf183c581c9b675e258305bdc"
+    },
+    {
+      "path": "lib/community-photos.js",
+      "size": 1974,
+      "sha256": "49e6c7a2996e5a967eec3890475b2af1f67d2cd7c10868def6af0703732776f1"
+    },
+    {
+      "path": "lib/course-entry.js",
+      "size": 441,
+      "sha256": "527f5ef53c662c65ffd61a1d1d6dd213c3e1faaf6c50c421a581036acd34f260"
+    },
+    {
+      "path": "lib/course-lesson-add.js",
+      "size": 2538,
+      "sha256": "f2a2f5bdb61c411c696d2a2968e2b1a9cf1adf351a90d3e5b937aa1099864071"
+    },
+    {
+      "path": "lib/course-lesson-edit.js",
+      "size": 3045,
+      "sha256": "34c8e56f22f61dfda0397b683345693964a02a2c7c5f74418d5b40870587826d"
+    },
+    {
+      "path": "lib/course-schedule-plan.js",
+      "size": 4762,
+      "sha256": "4cb27298abc82e7241b66378b1853df5c1d92cb506490d13577eb73d995d4d46"
+    },
+    {
+      "path": "lib/course-shipping.js",
+      "size": 1306,
+      "sha256": "0a99c7efd041ad19e7288a06e0313b2ee59e3f902c01509b058b733f47677a42"
+    },
+    {
+      "path": "lib/learning-activity.js",
+      "size": 783,
+      "sha256": "508f1ec44b977cd2155cbfeb6f940506781b69e6725f13b012667ec035809262"
+    },
+    {
+      "path": "lib/learning-groups.js",
+      "size": 3090,
+      "sha256": "fff14253659fde06f9666316598bcd3c7cfb4a7dced3f88112fe0edde8213ea7"
+    },
+    {
+      "path": "lib/learning-hours.js",
+      "size": 1285,
+      "sha256": "a67eb82ed6e7b8ab8301d04f8f889e9d2266a84fce99a33914128284855615c7"
+    },
+    {
+      "path": "lib/learning-leaderboard.js",
+      "size": 890,
+      "sha256": "cd194440076e6e882415cef25b82d31cbcb023ec8efd78b0575335aa159fc25c"
+    },
+    {
+      "path": "lib/lesson-actual-durations.js",
+      "size": 1012,
+      "sha256": "4c5cbd3e3422fedca858465f17cd9bee86da86fbad667076fca6142773d7585b"
+    },
+    {
+      "path": "lib/lesson-chronology.js",
+      "size": 1087,
+      "sha256": "3b82b0d93b7eb42e110c6cc165a256afb223248351812733688e056eba7b50c7"
+    },
+    {
+      "path": "lib/lesson-media-list.js",
+      "size": 3488,
+      "sha256": "b3d37bf774c3781dd8e0b6613ff1b9661bc3ce4cfb1063f246335dddc2189130"
+    },
+    {
+      "path": "lib/lesson-reschedule.js",
+      "size": 1632,
+      "sha256": "ec1f2c6edc90b8a105146d3b18c0046a08abab1df981ec57fd440aed0a808960"
+    },
+    {
+      "path": "lib/lesson-schedule-display.js",
+      "size": 1262,
+      "sha256": "ed10b2cecc0813d8ee2bf0dcb7cbdf9b0fb42015e1fbc205679097189d748ce7"
+    },
+    {
+      "path": "lib/lesson-topic.js",
+      "size": 1109,
+      "sha256": "bd8e8ecbfeff83f1a7405754b9996979a6cd5ff0d1db6cd0a9785fb143ab0137"
+    },
+    {
+      "path": "lib/lesson-version-progress.js",
+      "size": 825,
+      "sha256": "d899a2c3ffeaa8da64874af6513ab75e413230d60701081fff9a1f8041c78dda"
+    },
+    {
+      "path": "lib/live-address-snapshot.js",
+      "size": 876,
+      "sha256": "1b9e86d2010b882db001dc9a9105647605b5151c91a053c3cd76f047ba151919"
+    },
+    {
+      "path": "lib/live-session-binding.js",
+      "size": 2491,
+      "sha256": "abf4cc7f532c3506ba4e72306ef22e1d435f690cae7fcd379df60eae3a136b2d"
+    },
+    {
+      "path": "lib/live-session-lifecycle.js",
+      "size": 2814,
+      "sha256": "3f4805b9988fcb1989cf75fe18f498e1e397239abe3f42190bf6ff80c704c258"
+    },
+    {
+      "path": "lib/major-query.js",
+      "size": 551,
+      "sha256": "60c2a53098d8015c3437cbc6a2ba7f21b917ba256ed45f8ac240846b30bd0161"
+    },
+    {
+      "path": "lib/official-notices.js",
+      "size": 17204,
+      "sha256": "0d0dbd0e8bb9669e604fe6edfe2f46115562638fef69d2aa932a7eb47da286d7"
+    },
+    {
+      "path": "lib/order-actions.js",
+      "size": 7462,
+      "sha256": "2b7dfc44a4218466da9ff8c583b89c2ee46ce0ab6f3ea8a874aeb512313103cf"
+    },
+    {
+      "path": "lib/order-course-access.js",
+      "size": 1452,
+      "sha256": "40bae4491bfa137584502b3774f8166fe182722b8340ab8eb088afeca35469ae"
+    },
+    {
+      "path": "lib/order-number.js",
+      "size": 3051,
+      "sha256": "a8313ea3855ad640a5baaf82937341369c367ed7ab27e75a531c99fc6b29a844"
+    },
+    {
+      "path": "lib/package-owned.js",
+      "size": 1517,
+      "sha256": "35318eaf9850c2ac8e331c81376527f8ee514aaa7a38a300f9fee614a47f7453"
+    },
+    {
+      "path": "lib/paper-annotations.js",
+      "size": 3335,
+      "sha256": "1dae98479bb97f7fa54d28a588de440f044d7e6e725e8e8a2ad44155c5b90af9"
+    },
+    {
+      "path": "lib/paper-study.js",
+      "size": 13513,
+      "sha256": "431c0dd37637e35946e2dfde280ee1a40b4e2dc438c2399e09af40a4baabc35e"
+    },
+    {
+      "path": "lib/past-papers.js",
+      "size": 8066,
+      "sha256": "32153448bb1386253da4ab119761c413ec172cd8d917958899519374fffeb071"
+    },
+    {
+      "path": "lib/playback-heading.js",
+      "size": 1953,
+      "sha256": "d878392cdd2630fadebed6094d33737252f18bc0fbce064c99ca6fd8e9ce2b3f"
+    },
+    {
+      "path": "lib/portal-account.js",
+      "size": 672,
+      "sha256": "0761a89f28e9bb80e932a820d5cab7a436a70968b7a246fe3792c94c29296481"
+    },
+    {
+      "path": "lib/practice-scope.js",
+      "size": 2294,
+      "sha256": "57b4c10109dbcc285af1c95eae5a13852ccd4c1e7b9d6bde8677aaada1a2d3d3"
+    },
+    {
+      "path": "lib/prep-admissions.js",
+      "size": 6574,
+      "sha256": "ad4fe0cfe6d3bca985d7a07403e0115713582a31552e413c195312149893777a"
+    },
+    {
+      "path": "lib/prep-data.js",
+      "size": 7844,
+      "sha256": "7a47c1bd3ae59f6811b5c0d317b39916a4ad62d34f23a8aeeca400e4924a9347"
+    },
+    {
+      "path": "lib/province-content.js",
+      "size": 5671,
+      "sha256": "75822f38b87ef1dc25b51bdd7b86e9dceb61fde6f84fd1ebc343f46acae81c10"
+    },
+    {
+      "path": "lib/province-pdf-preview.js",
+      "size": 4527,
+      "sha256": "f4034ca977e18a0efff9de6fe7de38c1639da2176f8253ef02475e0e41a17c42"
+    },
+    {
+      "path": "lib/recording-pending-review.js",
+      "size": 1598,
+      "sha256": "f06f17fc081250fea3f7fee7d77ea56beb53ab1c94c1f475b41ed339260267fa"
+    },
+    {
+      "path": "lib/replay-camera-pair.js",
+      "size": 1159,
+      "sha256": "1499305b8481fc31b3efa1266de580daa4ccd49a519d06e4fcca517b3ca5e737"
+    },
+    {
+      "path": "lib/replay-chat-log.js",
+      "size": 1779,
+      "sha256": "a817a542fe46300baa910cc774b5e11560ba9a3c6a81b1eba9260dfc80d4ff49"
+    },
+    {
+      "path": "lib/replay-edit.js",
+      "size": 1994,
+      "sha256": "68e92681f6ebebd2442c0ca0a648ea7efe24add6474548d97c7daddd4a44e526"
+    },
+    {
+      "path": "lib/replay-playback.js",
+      "size": 730,
+      "sha256": "007affb6687e43c2250d63092af1235fd3f5625c3024b1b93a0ffb03cf299306"
+    },
+    {
+      "path": "lib/replay-session-groups.js",
+      "size": 995,
+      "sha256": "369aee7a07065a788fe65691e509fb7386a2e7347b52d731443597efaf4ffa7d"
+    },
+    {
+      "path": "lib/school-ownership.json",
+      "size": 6417,
+      "sha256": "d916e58abf84084c99f4c44db8584b8dfdc49a3a5272721c6b3952d7e31d91c6"
+    },
+    {
+      "path": "lib/session-scope.js",
+      "size": 3100,
+      "sha256": "5c7434cb8ab506ef964f3ee05186b523e08e9907cd305a2ec3d5f02e7f651797"
+    },
+    {
+      "path": "lib/shandong-school-codes-2026.json",
+      "size": 5959,
+      "sha256": "2a8aa2aa2cc19c20d3cabeb1be1ec68630b54815bfc64144a9f0692022a6e96d"
+    },
+    {
+      "path": "lib/shipping-region-display.js",
+      "size": 462,
+      "sha256": "ebd94fe9e1923623c948171a9f51359838411f1f1fc002138af5cfc0ea053334"
+    },
+    {
+      "path": "lib/sms-send-limit.js",
+      "size": 1130,
+      "sha256": "e9aeebfd2669aafea920c6993d275f5bf357021f05650473a9dfcb6b28853683"
+    },
+    {
+      "path": "lib/student-account-cancellation.js",
+      "size": 658,
+      "sha256": "96ef863a57032427e2c84687d103cdf6402ec106b1c4cb38309fb3315627744d"
+    },
+    {
+      "path": "lib/student-account-profile.js",
+      "size": 3644,
+      "sha256": "a80fa11326069b62bd8e81b8047784429a748969a3a9109fa8bc81796011d26b"
+    },
+    {
+      "path": "lib/student-admin-status.js",
+      "size": 1174,
+      "sha256": "29ee6d38c00fc9bc58c6e41dbd3eb4bd2c86d8b24a15f8d12e41bb36524c6be3"
+    },
+    {
+      "path": "lib/student-cancel-code.js",
+      "size": 1606,
+      "sha256": "4d581e34d76dab523b3b1c1d7f0e651441ddf1d20c4d2f0e6132d5557bc9b2ae"
+    },
+    {
+      "path": "lib/student-disable-reasons.js",
+      "size": 703,
+      "sha256": "63b2cb34ca6650e0049999be982e5590908cfad98f9c5d5c02ebd091970d5366"
+    },
+    {
+      "path": "lib/student-password-reset.js",
+      "size": 1329,
+      "sha256": "d8b18ca554a0e9c085f9ce7ae2b75c2e732b7d537dfe6eead25936398a40cc0b"
+    },
+    {
+      "path": "lib/student-phone-change.js",
+      "size": 3190,
+      "sha256": "a39c4fe2f37f29be10e9f397aa0a9958aa7e01192bb784ff9782676442764cb5"
+    },
+    {
+      "path": "lib/student-registration-identity.js",
+      "size": 1150,
+      "sha256": "376604169ae889c0163e9e072cfb3e1b82b8551aa458eead02e002d287a8b6ca"
+    },
+    {
+      "path": "lib/student-study-choice.js",
+      "size": 1571,
+      "sha256": "a4d955542390f46c9917154c3faa08d8506f2a8bce9eeb1dd381114d581e0e7e"
+    },
+    {
+      "path": "lib/teacher-course-order.js",
+      "size": 444,
+      "sha256": "8888cc31bc313f55492dce0736083a5033764df30977ddcb185fe60066fa6821"
+    },
+    {
+      "path": "lib/teacher-display-name.js",
+      "size": 112,
+      "sha256": "ddbcebd9b632147e2050af1c47a883058cde1f9758a4ae82e84b14e6f57c3036"
+    },
+    {
+      "path": "lib/teacher-lesson-entry.js",
+      "size": 1289,
+      "sha256": "4d6a2f9ea570ca13e0090653cb0ef0747643ad1d9ed6f73a1db87d8f9faf67b5"
+    },
+    {
+      "path": "lib/teacher-nickname.js",
+      "size": 130,
+      "sha256": "41fdb16c804592feaf269530da53198c88cc5b4dea3ee556d87df71f1e012770"
+    },
+    {
+      "path": "lib/vocabulary.js",
+      "size": 8926,
+      "sha256": "2500a473cb6682031b91b3c2c063314116c7104966e3d009d1fe6a5a1775a6ae"
+    },
+    {
+      "path": "lw2.html",
+      "size": 2196,
+      "sha256": "cc559a0e5495c2d699f4d84bb344bcbecb97dfa44141b183ea7d509c48955e63"
+    },
+    {
+      "path": "main.js",
+      "size": 45451,
+      "sha256": "ee98e2b9e6ec333a7c1413c10def405a72dbd070470933013f6319e84b636c89"
+    },
+    {
+      "path": "middleware/admin-access.js",
+      "size": 2680,
+      "sha256": "d3da046cc9f1257eeba25895207327ce4c78313e5258729a1b92d635de995fc4"
+    },
+    {
+      "path": "middleware/admin-domain.js",
+      "size": 7360,
+      "sha256": "f26ec578eea90a4cb268db638e5f49dbfc3b8cf31b5f01ed08ae40510eb8429f"
+    },
+    {
+      "path": "middleware/auth.js",
+      "size": 1254,
+      "sha256": "8e30754b5b4603fb317a06c477ec95a4147f7be11c8fe207d4686884472d9257"
+    },
+    {
+      "path": "middleware/course-access.js",
+      "size": 5036,
+      "sha256": "5d425611561e257e4ca315ca24515f666feae626d7184c847c1e60607dfdd120"
+    },
+    {
+      "path": "middleware/live-security.js",
+      "size": 9128,
+      "sha256": "83c8777dd3f8a0fb3ec41e2881602f15ee32ad29b54d7b8d5d19bd552d193888"
+    },
+    {
+      "path": "middleware/media-signing.js",
+      "size": 3184,
+      "sha256": "4860e753359a7ef5f4c5f3954d5a8e3f65c9a0addf918e0b8fc1a3385b290d94"
+    },
+    {
+      "path": "middleware/primary-site.js",
+      "size": 964,
+      "sha256": "b0bb79f9a5ea6436a3a948846310ec0198216b9ceb3bdb5e9fff4a949bee0eb6"
+    },
+    {
+      "path": "middleware/recording-auth.js",
+      "size": 1986,
+      "sha256": "b0f36f90fd2e35b9904716da5754d6d8e8965ee3c326d047c3e895f306e0f3be"
+    },
+    {
+      "path": "middleware/static-files.js",
+      "size": 2596,
+      "sha256": "2854152805049f4896e6ed135662a552487f4c93e81b6ee98f5c81f218ec29dd"
+    },
+    {
+      "path": "middleware/student-activity.js",
+      "size": 3200,
+      "sha256": "f3006a02db5674cd38a243eb6923d189d7a83445cbb0a3c5c4e2ad64cd370884"
+    },
+    {
+      "path": "middleware/student-auth.js",
+      "size": 823,
+      "sha256": "7cb06e92c1d61253ccc201b47e958251f1b7584d1992d8f0dd7928cefe450208"
+    },
+    {
+      "path": "middleware/student-status.js",
+      "size": 356,
+      "sha256": "3c010c5966fc8b0d244425bfcd3b4616d6fcb118b8edc405aee0121960c8af92"
+    },
+    {
+      "path": "middleware/trtc-tickets.js",
+      "size": 916,
+      "sha256": "93450b5d887d293be4075187c00542ce68e29aa31ccddc7ded970218659e3512"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 77987,
+      "sha256": "473fa3baa08ba99c8a28a3561d06ee30393b8bb84f4eec63abd6bb688da13f67"
+    },
+    {
+      "path": "package.json",
+      "size": 747,
+      "sha256": "759923e8d69060c3e31ebe9b2ac758bbbf57d565ff2ef7e2fa4ec2eea2d5114e"
+    },
+    {
+      "path": "player/flv.min.js",
+      "size": 144165,
+      "sha256": "733b9b325dbc59871a652c0a84f2f285a2cfd06cf2efcedcd87cb1e194cd1e8f"
+    },
+    {
+      "path": "player/hls.min.js",
+      "size": 543036,
+      "sha256": "bf908f85f3941c514bd3df640695d1bf1190798720a74569700f64cc19845d6b"
+    },
+    {
+      "path": "player/mediapipe/selfie_segmentation.js",
+      "size": 44542,
+      "sha256": "a4720d2d2374ec9df3510461ff186a4af427fb5bd402375e135875a991467da3"
+    },
+    {
+      "path": "player/mediapipe/selfie_segmentation_solution_simd_wasm_bin.js",
+      "size": 276493,
+      "sha256": "9406e7e30843bdca189689d4bea413f3e468f71e381560e583ef12792d26d46a"
+    },
+    {
+      "path": "player/mediapipe/selfie_segmentation_solution_simd_wasm_bin.wasm",
+      "size": 5694839,
+      "sha256": "d93e73677ef1fe791ff5407083c0f9ced6d6050a705bd6c20823fc05919d8dc4"
+    },
+    {
+      "path": "player/mediapipe/selfie_segmentation_solution_wasm_bin.js",
+      "size": 276488,
+      "sha256": "ed59858c14c9db26d34abbf0afa9017e5c6583a6ad63dae63d2fe42e19abfea5"
+    },
+    {
+      "path": "player/mediapipe/selfie_segmentation_solution_wasm_bin.wasm",
+      "size": 5587523,
+      "sha256": "37665276fd8e38589a28b07ddec805266efb1b7a1a52fd36667ef11dff43a847"
+    },
+    {
+      "path": "player/tcplayer.min.css",
+      "size": 63658,
+      "sha256": "5c903d86961c78e2799ac8b4f253663753ed86cc5ecc345767f66a9921287cf6"
+    },
+    {
+      "path": "player/tcplayer.min.js",
+      "size": 634205,
+      "sha256": "c6e8a9516a37a8ba8702aa35c56371bdc9206c4347826ae3176fa470a62a061d"
+    },
+    {
+      "path": "player/trtc.js",
+      "size": 584740,
+      "sha256": "4baea34998a096bfec2297e6d39077f0c92511162e55fa99f2516dccc9289b33"
+    },
+    {
+      "path": "public/contact.html",
+      "size": 1382,
+      "sha256": "a1694222b5d3f8b4c44928b66b4f42cfa996a6033294848f3c44a6328c7827c3"
+    },
+    {
+      "path": "public/css/account-status-button.css",
+      "size": 1791,
+      "sha256": "ece914646276de9eb150681332e2e10c21da21c997f5ba69ccd4cb913b4f075c"
+    },
+    {
+      "path": "public/css/admin-form-dialog.css",
+      "size": 1509,
+      "sha256": "e89efc28780b6144af4eb4a07b6d78f92fea16aa1d6e03e4fec6d7903f15e261"
+    },
+    {
+      "path": "public/css/auth-feedback.css",
+      "size": 1617,
+      "sha256": "bf51ab43986b13478de0cdd0f0206fec7fbd3f499026081e800fe2ec9dad9722"
+    },
+    {
+      "path": "public/css/avatar-gender.css",
+      "size": 1258,
+      "sha256": "a45dad978d3c67dd3175f8e36289fe2b151977a07089842e1739348e56609601"
+    },
+    {
+      "path": "public/css/backend-actions.css",
+      "size": 4132,
+      "sha256": "f4d37faf648c9877171255dc7ad65647caddad30a4041619884abb9eb39e22c5"
+    },
+    {
+      "path": "public/css/backend-typography.css",
+      "size": 7415,
+      "sha256": "dc435ccba6754c5df81b289f53f6e0b9a6af3a26c8d49fd1f8d78447f8cd5c97"
+    },
+    {
+      "path": "public/css/business-dashboard.css",
+      "size": 8890,
+      "sha256": "c648fe070bad71215a14ac506e38cebeb1d74a72dcd73b04852bb04e510ba0a4"
+    },
+    {
+      "path": "public/css/button-press.css",
+      "size": 896,
+      "sha256": "29c8947f6dd166af90e37ee76f28ea1638cfa9a6bc376dd1f31c7abc9ff17caa"
+    },
+    {
+      "path": "public/css/calendar-standard.css",
+      "size": 14069,
+      "sha256": "0861903e48239cd1e08b6ec17cad7abe3eda39afeb312f559a92d3b3759817e0"
+    },
+    {
+      "path": "public/css/classroom-chat.css",
+      "size": 5926,
+      "sha256": "74178d8749c7487ef58d9ec968ec4d26f24cdea9838cfdb464d797bab24ebd37"
+    },
+    {
+      "path": "public/css/classroom-ui.css",
+      "size": 2749,
+      "sha256": "eabad4e43afeab731ca0fe438281201dbd7ded604fb16ee901b4b5b88c8ea6b1"
+    },
+    {
+      "path": "public/css/community-editorial.css",
+      "size": 85768,
+      "sha256": "f64146ebb96115388ecd9a69fcd2e6eb617d4f483a98eaf3f5f61067666724e3"
+    },
+    {
+      "path": "public/css/community-growth.css",
+      "size": 10757,
+      "sha256": "71038371847bce8c3b77994a4d496f22bc71b3e2216a962cd3f48873da12604d"
+    },
+    {
+      "path": "public/css/community-shell.css",
+      "size": 2649,
+      "sha256": "85a82d6f995cdfb2fbe1687d8ed1d8a8ccbc969d330cc10859326778271be4a7"
+    },
+    {
+      "path": "public/css/community-social.css",
+      "size": 11332,
+      "sha256": "c21908346e2be9323b07d3bf70e1ef8f1e287b18ba444691d0fa2750cb2bd011"
+    },
+    {
+      "path": "public/css/community-studio.css",
+      "size": 22960,
+      "sha256": "a4b4c9fd5bd384f3392b0419cd6c8f2674b0774b5bba6b1299e6e731ef45329f"
+    },
+    {
+      "path": "public/css/course-detail-palette.css",
+      "size": 4779,
+      "sha256": "a88175ab53c564a8bc17a3682ac0e97895e5bc31aad14329985f66237307d2f8"
+    },
+    {
+      "path": "public/css/course-entry.css",
+      "size": 2643,
+      "sha256": "7265363052ea8330c5285a4242b39cdae193183a67868fa5a5ba9ef817819fba"
+    },
+    {
+      "path": "public/css/dialog-standard.css",
+      "size": 3311,
+      "sha256": "da3296473c685b19f34b46ea68d2e06c1a3b15bd41cca3bedbbbde4694b8705c"
+    },
+    {
+      "path": "public/css/home-content-type.css",
+      "size": 4464,
+      "sha256": "5629de1a6421d80df1aa730ae3f98d381cfa97cc0bbec71c5714ff8fd44507cf"
+    },
+    {
+      "path": "public/css/home-side-panels.css",
+      "size": 55209,
+      "sha256": "3b2063c85563d560630850075e89ccd5038494fe5d244e396501518433a6fe3a"
+    },
+    {
+      "path": "public/css/learning-activity.css",
+      "size": 3279,
+      "sha256": "546d856ec3ea813793668cd90c20bbb5e580f6177d847dd5a1b6662094bdbe56"
+    },
+    {
+      "path": "public/css/lesson-session-controls.css",
+      "size": 2160,
+      "sha256": "67df4b54cfddbe4b6964ba69218931f0e65b3e628abebc75c3ca7c9843124e23"
+    },
+    {
+      "path": "public/css/live-replay-layout.css",
+      "size": 5296,
+      "sha256": "694dbbdfad41061e3f3c20cc17b3f3a2efa0c91f87d2056d9f34eac825f2dcd2"
+    },
+    {
+      "path": "public/css/live-standard.css",
+      "size": 2172,
+      "sha256": "f569c389c072227708eca7b0b77ca2ae0320572d068de1e7d6002cbc8523a701"
+    },
+    {
+      "path": "public/css/live-watch-base.css",
+      "size": 7150,
+      "sha256": "5ee26a97e2f24ae36cd3f868b3788bbf1033972d63fa77428219262fc00f635f"
+    },
+    {
+      "path": "public/css/official-notices.css",
+      "size": 2252,
+      "sha256": "f81aa4af926e3c73230fc41d817fc3007876c23e8992ef7df8fdc170c8cabb3a"
+    },
+    {
+      "path": "public/css/paper-workspace-ui.css",
+      "size": 38766,
+      "sha256": "e13e41e8558d51566e3e5741b39864f3acafbd2821b0ff6a4fbd575333e8bee1"
+    },
+    {
+      "path": "public/css/past-paper-studio.css",
+      "size": 42771,
+      "sha256": "9d42c98b52a8780f693698f2a1350c88d3069592b46499adc5043c0c6bdaa955"
+    },
+    {
+      "path": "public/css/past-paper-study.css",
+      "size": 6017,
+      "sha256": "ad7e6d369df180b8825d4d32d0b5194800846aab37fab812cd7d200802bb67aa"
+    },
+    {
+      "path": "public/css/playback-ui.css",
+      "size": 2012,
+      "sha256": "9b0ab50f6187ff417666b76c0c32551b77f3d8111b985ced5c1ff01292da38c7"
+    },
+    {
+      "path": "public/css/player-header.css",
+      "size": 464,
+      "sha256": "3224185127090b1baa7d53ea54d7bcc5e68a4e856cddaaab68307e2d2b42045a"
+    },
+    {
+      "path": "public/css/player-themes.css",
+      "size": 6629,
+      "sha256": "f2625d849a6c8de4b6302b1d766026de8666483153ee235d7ec204eff5100461"
+    },
+    {
+      "path": "public/css/player-transport.css",
+      "size": 6187,
+      "sha256": "6b07145dce179bc5c918b0be29a3c4bedb055f681ffce0f69845d08f2734d75c"
+    },
+    {
+      "path": "public/css/player-volume.css",
+      "size": 3559,
+      "sha256": "107dbe2f76379893332cdd852ad6ae447167ce1940da064b3de6b2b07e0101fd"
+    },
+    {
+      "path": "public/css/practice-studio.css",
+      "size": 92340,
+      "sha256": "c0994101450f54424ce310533b4317dd3318c153e6b705b3d2c01ccb97a85119"
+    },
+    {
+      "path": "public/css/province-content.css",
+      "size": 3211,
+      "sha256": "10200adf2fa7dd1a6aaa1f7b8776b752e0d1a6cafa098129f0afda9e8e478093"
+    },
+    {
+      "path": "public/css/replay-brand-palette.css",
+      "size": 2082,
+      "sha256": "9098acaba9ffbeffb5987d43e5db51b24f79d46d74aa821c279704df2feb5e70"
+    },
+    {
+      "path": "public/css/replay-duo-base.css",
+      "size": 7231,
+      "sha256": "fdccd228149abbbdffab12c9e8d1822e3a6f8eefa5407e77413a571c657f62f9"
+    },
+    {
+      "path": "public/css/replay-rate.css",
+      "size": 903,
+      "sha256": "767accd8071499ed0dbc24f02ad5d277b51c07a82108faa288093ba19d0477e1"
+    },
+    {
+      "path": "public/css/replay-studio.css",
+      "size": 6865,
+      "sha256": "734376b31df829025c314666a4e60fa3dcd91a6e669613c56d7af3d06d932a27"
+    },
+    {
+      "path": "public/css/resource-preview.css",
+      "size": 5394,
+      "sha256": "13e63cddab9be14f129927e7fee12e3c71bbecd8a0a35ad5cf425eb26ec23d33"
+    },
+    {
+      "path": "public/css/scrollbar-standard.css",
+      "size": 1150,
+      "sha256": "956a84a0c80462955583fed8a554f68675e139fe861b483463b62a08bb9e6c48"
+    },
+    {
+      "path": "public/css/student-account.css",
+      "size": 37406,
+      "sha256": "e6ef1cd6b26cc670873c93260544ef59475b37b86d4853d6845404a0bcbe164f"
+    },
+    {
+      "path": "public/css/student-controls.css",
+      "size": 20763,
+      "sha256": "33ebb68707520d41d502aad6eb69f59b838c934c6e3982f220bfc16b6dbda3a7"
+    },
+    {
+      "path": "public/css/student-login.css",
+      "size": 33140,
+      "sha256": "c7482b7bdd7c2ac133ad96dd8955ace7e81b7cac17df9cddf085d4463141a9db"
+    },
+    {
+      "path": "public/css/student-orders.css",
+      "size": 10439,
+      "sha256": "c0a65cd63a96d5fb870cd12c371a820f2ba40f4a6fd397969f466252611f6c44"
+    },
+    {
+      "path": "public/css/student-study-choice.css",
+      "size": 393,
+      "sha256": "c4ec5d98ad158b26ba2443d009d10195786d453ff4d6216b7333810b41991206"
+    },
+    {
+      "path": "public/css/student-study-sync.css",
+      "size": 308,
+      "sha256": "3fd5b6755ae50d2648a854392bc12a7aab268c7880e7a2f2caca2b706086e160"
+    },
+    {
+      "path": "public/css/student-theme.css",
+      "size": 53110,
+      "sha256": "26cd3d76459be6409f6a007f2460c769df89c7d428aab424b4aa3612788b92c2"
+    },
+    {
+      "path": "public/css/student-timetable.css",
+      "size": 11668,
+      "sha256": "e59078689d8dccf21a5d1d257d44d5b1b94b15981e126488d5e6208f7bdcf1fd"
+    },
+    {
+      "path": "public/css/student-topnav.css",
+      "size": 3565,
+      "sha256": "d39d1df6d2e237efd1b8ec70246ceb228945f541bb6e4a043a2b7572def1aa2e"
+    },
+    {
+      "path": "public/css/student-viewer-avatar.css",
+      "size": 463,
+      "sha256": "afba54dcdfeaa382a837b0e1d85f51ae0568089013cb80323e28cf6647722b0a"
+    },
+    {
+      "path": "public/css/student-workbench.css",
+      "size": 36686,
+      "sha256": "cd8e4a413255856d1261b8366390289915dd61cdbc06387bf0a697da240981ec"
+    },
+    {
+      "path": "public/css/support-chat.css",
+      "size": 4167,
+      "sha256": "ffeb83ce7c14d0ef9e9a007d8a34657a0affc38e221ecd12c6dcdd2ca3dcb31b"
+    },
+    {
+      "path": "public/css/table-standard.css",
+      "size": 20397,
+      "sha256": "8c612fa99e832a720655d9c4faee99e6faf10aa1629f3f2732a7cb1a2df272f9"
+    },
+    {
+      "path": "public/css/teacher-backend.css",
+      "size": 13336,
+      "sha256": "aef0cb590a92414813922bf8bb7855bd01785984369177da541d55b9ee4ccf07"
+    },
+    {
+      "path": "public/css/teacher-player-standard.css",
+      "size": 14908,
+      "sha256": "a1629dc9962a9d1d6983d6be6ac911ed58da9a32c3dcea52146c96c10092bfc9"
+    },
+    {
+      "path": "public/css/teacher-studio-base.css",
+      "size": 13092,
+      "sha256": "cb3e3f484b7dc92b63ef496141fe9541a30e0f1408f2b8e68e7c1d0ff468a3d9"
+    },
+    {
+      "path": "public/css/typography-standard.css",
+      "size": 4773,
+      "sha256": "7987a38970b84766c488682e89696ceef6f094d9fd232db4417c54f82bca2d92"
+    },
+    {
+      "path": "public/css/ui-actions.css",
+      "size": 8342,
+      "sha256": "531eeb8f16e76e33cfabbbb400ed2280872edb393bc1b49869221d2938a1c87d"
+    },
+    {
+      "path": "public/css/vocabulary-studio.css",
+      "size": 13233,
+      "sha256": "bf37c59f2084b9f0d66116581f08c9cdbbc76fa93dc920eca9512ae9fe937643"
+    },
+    {
+      "path": "public/images/brand-green/app-rounded.png",
+      "size": 40273,
+      "sha256": "1692cc0eca7af57810eb93ddfbbf4a55c0741e784695a58a2904cd303b499752"
+    },
+    {
+      "path": "public/images/brand-green/app-rounded.svg",
+      "size": 1342,
+      "sha256": "1a458da89d6c34d0f5232220b0051ee700dacb6c0d429f04ce435cba8b091832"
+    },
+    {
+      "path": "public/images/brand-green/app-square.png",
+      "size": 27874,
+      "sha256": "77756be9244885ac000f3306e35fef58ce5fb0eaceda9cb9278aa6775e4c7663"
+    },
+    {
+      "path": "public/images/brand-green/app-square.svg",
+      "size": 1340,
+      "sha256": "0c1d221ea649b0285ee04e382a8d0345c376b63009fbe094b7ee91fed4299bcd"
+    },
+    {
+      "path": "public/images/brand-green/backend-contrast-20261020-180.png",
+      "size": 6581,
+      "sha256": "0de7d1cebbef331b9a497ec4dd702adb10de52986f5f59e10f068873572a8631"
+    },
+    {
+      "path": "public/images/brand-green/backend-contrast-20261020-32.png",
+      "size": 1160,
+      "sha256": "b6a3c235c297095b1e58a1be8a00fd5dd4f78a63a7ef83166f3aec666a2fbdc8"
+    },
+    {
+      "path": "public/images/brand-green/backend-contrast-20261020.ico",
+      "size": 5761,
+      "sha256": "1e0da8a0506ce6d338ddf1d7887633d53e545f273363e7f69b0e074dae918c4a"
+    },
+    {
+      "path": "public/images/brand-green/backend-icon-20261019-180.png",
+      "size": 9696,
+      "sha256": "00eb1100d3caa5abdc944934b7790cf4ceec7c7a1285cbd3df0bd98d0e52e155"
+    },
+    {
+      "path": "public/images/brand-green/backend-icon-20261019-32.png",
+      "size": 1498,
+      "sha256": "fd6beb27b9db0a528ab4129045d9f9f6afb7fd8e52c29d9fd6eaee59ccfeb777"
+    },
+    {
+      "path": "public/images/brand-green/backend-icon-20261019.ico",
+      "size": 7969,
+      "sha256": "0f8c48ecd4da5d8727ec99df1e460fb3e81e0a32779e44d26b3f11851d6d0abd"
+    },
+    {
+      "path": "public/images/brand-green/backend-solid-20261019-180.png",
+      "size": 6729,
+      "sha256": "5988cd822a7fe1de4e3f9e9da9c0cdc491b4108731ffed085b205bb591744c5d"
+    },
+    {
+      "path": "public/images/brand-green/backend-solid-20261019-32.png",
+      "size": 1119,
+      "sha256": "2e63182a836af805a6bd422fbeadedc0971e47d9caff477825d744f74320f89b"
+    },
+    {
+      "path": "public/images/brand-green/backend-solid-20261019.ico",
+      "size": 5910,
+      "sha256": "b08e17847428128d4a35a3576406791f58fb7193440b47788d6f7647d7ac1728"
+    },
+    {
+      "path": "public/images/brand-green/chengze-site-original-20261020-2-180.png",
+      "size": 9696,
+      "sha256": "00eb1100d3caa5abdc944934b7790cf4ceec7c7a1285cbd3df0bd98d0e52e155"
+    },
+    {
+      "path": "public/images/brand-green/chengze-site-original-20261020-2-32.png",
+      "size": 1498,
+      "sha256": "fd6beb27b9db0a528ab4129045d9f9f6afb7fd8e52c29d9fd6eaee59ccfeb777"
+    },
+    {
+      "path": "public/images/brand-green/chengze-site-original-20261020-2.ico",
+      "size": 7969,
+      "sha256": "0f8c48ecd4da5d8727ec99df1e460fb3e81e0a32779e44d26b3f11851d6d0abd"
+    },
+    {
+      "path": "public/images/brand-green/education-dark.png",
+      "size": 86487,
+      "sha256": "b932a358234950ce7df2ee8014090a45a0d7c17296e85b781162358a50867615"
+    },
+    {
+      "path": "public/images/brand-green/education-dark.svg",
+      "size": 14880,
+      "sha256": "3fe80f4e5697f0c5ed83727cc12795828575a1a4859d56a46b38f777043d9b21"
+    },
+    {
+      "path": "public/images/brand-green/education-light.png",
+      "size": 93139,
+      "sha256": "47e2780fdb812e546e490addd77f120f8b985baa6ad99b31882a317fcd7dbfa1"
+    },
+    {
+      "path": "public/images/brand-green/education-light.svg",
+      "size": 14880,
+      "sha256": "ab67de7579a22d499a399d8537a575f545e7c661dad58651749c9fc9ce74409e"
+    },
+    {
+      "path": "public/images/brand-green/favicon-compact-test-20261020-180.png",
+      "size": 11512,
+      "sha256": "24fdd935444e0cc13c69ccbf6a7be53bb32c2322bce9cfbe9c4aca276b64d042"
+    },
+    {
+      "path": "public/images/brand-green/favicon-compact-test-20261020-32.png",
+      "size": 1730,
+      "sha256": "14d8c602cfda02b154098ede0206ee27fb6daccf0e4d5cc567ae1cb0554acb8e"
+    },
+    {
+      "path": "public/images/brand-green/favicon-compact-test-20261020.ico",
+      "size": 9370,
+      "sha256": "6fcf357c8938325bdad5067e880686f941dec1c220440155ffaf8483badab9e7"
+    },
+    {
+      "path": "public/images/brand-green/mark.png",
+      "size": 39568,
+      "sha256": "f8ac149f2c7524919dd4f68ab08113814fe75bf243c3f804f465b6ecd25d8c4a"
+    },
+    {
+      "path": "public/images/brand-green/mark.svg",
+      "size": 1184,
+      "sha256": "9a34406da489e5ce8f2c7e2a2d5f10dd66ead213807a3c92d146da5c82d23bd6"
+    },
+    {
+      "path": "public/images/brand-green/online-dark-aligned.svg",
+      "size": 15388,
+      "sha256": "9366e9812bbe5bc6e012dd3d3ebc6f66de474a4ab2d241919aaa396b69dad64f"
+    },
+    {
+      "path": "public/images/brand-green/online-dark.png",
+      "size": 135821,
+      "sha256": "41c08020292d3673931623c3ed91e39d33de69218e343e5de915a334b2e00f6d"
+    },
+    {
+      "path": "public/images/brand-green/online-dark.svg",
+      "size": 15389,
+      "sha256": "b8aff8ab4bc642ed70855fc56de6243e2d9d56d795d510087a07e4247b0ad815"
+    },
+    {
+      "path": "public/images/brand-green/online-light.png",
+      "size": 146084,
+      "sha256": "fd77e48740c9d1bbfe8545ed6b11541e11472a77fbb81e7046ca63719c152e78"
+    },
+    {
+      "path": "public/images/brand-green/online-light.svg",
+      "size": 15389,
+      "sha256": "8385163076a73b151578514b97c44f9cb5d7e68e9e6fd3de9c6fd253e1216f4d"
+    },
+    {
+      "path": "public/images/brand-green/online-reference-dark.png",
+      "size": 89626,
+      "sha256": "25318269fcd56857ae327558038ad0c21c6d8c8f608dfaf4beda73b5f5e5335d"
+    },
+    {
+      "path": "public/images/brand-green/online-reference-dark.svg",
+      "size": 15463,
+      "sha256": "7828eef482904ebc3eb8e2b32525027d0145619128476a26c738230035f7451a"
+    },
+    {
+      "path": "public/images/brand-green/online-reference-light.png",
+      "size": 96355,
+      "sha256": "622a8a7e8bd41f8129c4308c10b5f43fe4773e545ac8ab1ca00dd7690656bc12"
+    },
+    {
+      "path": "public/images/brand-green/online-reference-light.svg",
+      "size": 15463,
+      "sha256": "622954918a41e575e007a560fac3d9db04f15abc88b23a23e7349717dbd5698f"
+    },
+    {
+      "path": "public/images/campaigns/chengze-2027-study-20261024.png",
+      "size": 1892899,
+      "sha256": "077caae38d3834edb8dc338763fa758558797ab9067288e2ede6b467da3c3311"
+    },
+    {
+      "path": "public/images/campaigns/chengze-class-native-20261024.svg",
+      "size": 2557,
+      "sha256": "3b9e3ae133de259ad7d071d00079567cbff822f7c0243e12ba85de797e1684b8"
+    },
+    {
+      "path": "public/images/campaigns/chengze-class-photo-20261024.png",
+      "size": 1113070,
+      "sha256": "827f2e8b937b4e1c9fc17a92c5633b36ebc70cac059a5e1d1903e8d59e16ffef"
+    },
+    {
+      "path": "public/images/campaigns/chengze-class-photo-20261024.webp",
+      "size": 51976,
+      "sha256": "f11abda9b495e6505576400a08e94f87aa22eb07f4d7dcd2bc2f70ac11677922"
+    },
+    {
+      "path": "public/images/campaigns/chengze-class-study-20261024.png",
+      "size": 2067346,
+      "sha256": "518d3a298691a9434f1313a4476a2f988f38e713b8a3d8799f257ec32d650349"
+    },
+    {
+      "path": "public/images/campaigns/chengze-class-study-20261024.webp",
+      "size": 155162,
+      "sha256": "3f6c4e9b5802a8e65979399c43382d793fe763299e370222d3e23ad05a77af73"
+    },
+    {
+      "path": "public/images/campaigns/chengze-review-20261024.png",
+      "size": 1955872,
+      "sha256": "a851e0c5cf50cb3fe4108dc43b6b0904d9cc85f49b9077d1202c97bcb405f7d6"
+    },
+    {
+      "path": "public/images/campaigns/chengze-review-native-20261024.svg",
+      "size": 2596,
+      "sha256": "80aa201254bcc7e842402978884c4d1c803cc966641aa5579d4ab51f8ea2c720"
+    },
+    {
+      "path": "public/images/campaigns/chengze-review-photo-20261024.png",
+      "size": 1224311,
+      "sha256": "1bc2e95d537628c04da30c51e6afbddda5cf4599a301d9e3b9489bf64c30d8d9"
+    },
+    {
+      "path": "public/images/campaigns/chengze-review-photo-20261024.webp",
+      "size": 61552,
+      "sha256": "291c3ded14fa8e89d9791f5ad14de3324b6e8918d22144d5175d99c65d2aff90"
+    },
+    {
+      "path": "public/images/campaigns/chengze-study-native-20261024.svg",
+      "size": 2233,
+      "sha256": "9d38ac67ffe73b21b33c6f5da10d0299a296799904f811bc1c80aeb4a4ebe714"
+    },
+    {
+      "path": "public/images/campaigns/chengze-study-photo-20261024.png",
+      "size": 1230784,
+      "sha256": "e4f66efca698e4d9bd841d9a1dc02a24ac9fd212e2d813f387d7b40cb4043a56"
+    },
+    {
+      "path": "public/images/campaigns/chengze-study-photo-20261024.webp",
+      "size": 55726,
+      "sha256": "2dc019224414b7bab0405f5d8758f26dfe42f54c6239e3ddc1abc6142fb09fb3"
+    },
+    {
+      "path": "public/images/campaigns/home-2027-start-20261024.png",
+      "size": 2199162,
+      "sha256": "4bc5654a6eb501f2efef20a0db8b89c41ddf933532c7428e33e47c4cab789ec3"
+    },
+    {
+      "path": "public/images/campaigns/home-brand-169-20261104.png",
+      "size": 1938459,
+      "sha256": "cc672225fbd558ebd141673e343076ccd9aa542cf748ecc4a66e256aede3b408"
+    },
+    {
+      "path": "public/images/campaigns/home-brand-20261026.png",
+      "size": 2126311,
+      "sha256": "a4ab13b61d814921a6293a08e540d2f86b0cd584faf3d25411abd9f1b9aae4fb"
+    },
+    {
+      "path": "public/images/campaigns/home-brand-20261104.png",
+      "size": 1805258,
+      "sha256": "c721b62bfeac34a6104e29fc94f5ecd9f9c1bc79e929cfe1b8efdce351c94e3c"
+    },
+    {
+      "path": "public/images/campaigns/home-brand-219-20261104.png",
+      "size": 1964120,
+      "sha256": "36b2282819ecf60663f6df0b3df95855d7fbb9367ba909ce6601f0fa7cd88419"
+    },
+    {
+      "path": "public/images/campaigns/home-brand-219-20261104.webp",
+      "size": 122616,
+      "sha256": "8b11a0ec8b19d7be013dd44cf5a732c4af160c318435e9baa86d76835ca646c9"
+    },
+    {
+      "path": "public/images/campaigns/home-brand-43-20261104.png",
+      "size": 1924983,
+      "sha256": "96d0afa8eafc496fb9046dc8aa7161b1e635400dc7e1d7ed84caa17851923f0d"
+    },
+    {
+      "path": "public/images/campaigns/home-brand-marble-20261204.webp",
+      "size": 233272,
+      "sha256": "dcf580720133a970e0c74a2adc3ccb18ee7af8ee29982864c9bb843423a541ba"
+    },
+    {
+      "path": "public/images/campaigns/home-brand-small-20261104.png",
+      "size": 1789343,
+      "sha256": "0b8cdbfb2146a090ebc1182cfe72ada63842a60e62e89c4e32362b723bf6f9f4"
+    },
+    {
+      "path": "public/images/campaigns/home-daily-20261024.png",
+      "size": 1999163,
+      "sha256": "8500fcba8db4fd1cb3080420dd1f8c9c012102afcad6e7c632c136b08f904f7c"
+    },
+    {
+      "path": "public/images/campaigns/home-plan-20261024.png",
+      "size": 1982225,
+      "sha256": "c6642ae3887c00f238fb560eac37c80629b927b6a8f5ef340dbebc8e4196722a"
+    },
+    {
+      "path": "public/images/chengze-confirmed-dark.svg",
+      "size": 17679,
+      "sha256": "b9125fe46ba9f45b95e89bfe1acba8919f9d3f7440102bc63552c6a93259af37"
+    },
+    {
+      "path": "public/images/chengze-confirmed-light.svg",
+      "size": 17679,
+      "sha256": "da8ca9e2055092fb705e828dba3d3f379f72c988548d66b684db3894fb8cfb5c"
+    },
+    {
+      "path": "public/images/chengze-confirmed-mark.svg",
+      "size": 1184,
+      "sha256": "9a34406da489e5ce8f2c7e2a2d5f10dd66ead213807a3c92d146da5c82d23bd6"
+    },
+    {
+      "path": "public/images/chengze-red-dark.svg",
+      "size": 17679,
+      "sha256": "9dbf02ca2460465ca13c09f9260b6444e07489878149a0f438b6e645d95f2313"
+    },
+    {
+      "path": "public/images/chengze-red-light.svg",
+      "size": 17679,
+      "sha256": "200a0dfcb7325b9787c408c7caeaa03fd4990a001962f74e318e503e3266d783"
+    },
+    {
+      "path": "public/images/chengze-red-mark.svg",
+      "size": 1184,
+      "sha256": "1aa2308cd351c76414dbba6a3c4e18a2d8f92dd30debe1581db0e22a500118ee"
+    },
+    {
+      "path": "public/images/chengze-teal-dark.svg",
+      "size": 17679,
+      "sha256": "b9125fe46ba9f45b95e89bfe1acba8919f9d3f7440102bc63552c6a93259af37"
+    },
+    {
+      "path": "public/images/chengze-teal-light.svg",
+      "size": 17679,
+      "sha256": "da8ca9e2055092fb705e828dba3d3f379f72c988548d66b684db3894fb8cfb5c"
+    },
+    {
+      "path": "public/images/chengze-teal-mark.svg",
+      "size": 1184,
+      "sha256": "9a34406da489e5ce8f2c7e2a2d5f10dd66ead213807a3c92d146da5c82d23bd6"
+    },
+    {
+      "path": "public/images/chengze-thicker-dark.svg",
+      "size": 17679,
+      "sha256": "b9125fe46ba9f45b95e89bfe1acba8919f9d3f7440102bc63552c6a93259af37"
+    },
+    {
+      "path": "public/images/chengze-thicker-light.svg",
+      "size": 17679,
+      "sha256": "da8ca9e2055092fb705e828dba3d3f379f72c988548d66b684db3894fb8cfb5c"
+    },
+    {
+      "path": "public/images/chengze-thicker-mark.svg",
+      "size": 1184,
+      "sha256": "9a34406da489e5ce8f2c7e2a2d5f10dd66ead213807a3c92d146da5c82d23bd6"
+    },
+    {
+      "path": "public/images/community-anonymous.svg",
+      "size": 466,
+      "sha256": "a1668ccc2978c568737102d797349352b646fffead0caad6843b29b888de5a8d"
+    },
+    {
+      "path": "public/images/default-avatars/bear.svg",
+      "size": 682,
+      "sha256": "c3c2afb588dd1f8eaea32e546afe08d578cccf21d892be4595e319e267de07ef"
+    },
+    {
+      "path": "public/images/default-avatars/cat.svg",
+      "size": 711,
+      "sha256": "49f8dcfe84e33bec409a53b6c8dc514e89be8c34d994cb1efa9ab0b5d475189a"
+    },
+    {
+      "path": "public/images/default-avatars/chick.svg",
+      "size": 536,
+      "sha256": "8eb8e1f272f8de2ad6f8e4cb0a23cd45dc71807d8d830885d25b2263685c24cb"
+    },
+    {
+      "path": "public/images/default-avatars/fox.svg",
+      "size": 768,
+      "sha256": "7a9b928766b588079fc22deab40e5d5e1b079bedcdcb0388bfa5d20e641a7f55"
+    },
+    {
+      "path": "public/images/default-avatars/frog.svg",
+      "size": 682,
+      "sha256": "7cdcbcdf6c0606f29bbd0a092aa8b1950574bbefdffeb36448e3d5477961067f"
+    },
+    {
+      "path": "public/images/default-avatars/panda.svg",
+      "size": 849,
+      "sha256": "a4e17ec0c1938dedc69ae2749a2e43eff122e6c427cc13b1cb34d5639a31194d"
+    },
+    {
+      "path": "public/images/default-avatars/penguin.svg",
+      "size": 538,
+      "sha256": "1cb8ca2f38510487e67c1ed2ebb1a72f15674c0b767544cfa8522b61a2e5c876"
+    },
+    {
+      "path": "public/images/default-avatars/rabbit.svg",
+      "size": 789,
+      "sha256": "7fb4d29ebe65182c0f9789d96a80a089a92ef617e96132d579fe720d1e532e0b"
+    },
+    {
+      "path": "public/images/exam-paper.svg",
+      "size": 875,
+      "sha256": "1b90372d20ab29d032093ff9ee01993cefafcf9d839446f3660808f97f6013c2"
+    },
+    {
+      "path": "public/images/logo.svg",
+      "size": 1184,
+      "sha256": "9a34406da489e5ce8f2c7e2a2d5f10dd66ead213807a3c92d146da5c82d23bd6"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-chinese/page-1.jpg",
+      "size": 137015,
+      "sha256": "288be88b8a56c198093c161ecb6fb9f83aab4d3a7311b9a4070f8c4090ac78c7"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-chinese/page-2.jpg",
+      "size": 123431,
+      "sha256": "b43fb9bc2faa4e71002bb0046ad63b8bbe756b0449602ee2fe852ccb8faed319"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-chinese/page-3.jpg",
+      "size": 109402,
+      "sha256": "48c43306958259dee6d2eea41ae04b0540340fee0fbee938bb3ca0a849072641"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-chinese/page-4.jpg",
+      "size": 112646,
+      "sha256": "682b6c2f6e1f298904aafba9fd8e04d1c0b2bc92b3c72bac81a471ed049fe38c"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-chinese/page-5.jpg",
+      "size": 90614,
+      "sha256": "77cc00ae54eb091bb62e3b5f1f2ab6175b799be349ea5e66b43a8033758f1213"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-chinese/page-6.jpg",
+      "size": 121568,
+      "sha256": "77d0c9b457a7a48ffa195cf92c5238ff11b655e92b32058cb2f84c71796ff798"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-chinese/page-7.jpg",
+      "size": 269970,
+      "sha256": "c22b2014c826df151bbdecbbcf880a46bf61a8e864309cfe8b9c71ce9a36eb8c"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-chinese/page-8.jpg",
+      "size": 119151,
+      "sha256": "62428d50ce7834d2d20d7adaf9df8cd48063f9e35d92e5587abb0c5be02af488"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-01.jpg",
+      "size": 157072,
+      "sha256": "8d78e0d8c9d9578ec44c4099ffa0846fd90980c0b3a1396d9e6813f2a93fc02c"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-02.jpg",
+      "size": 141820,
+      "sha256": "fd9941fe48990dcf631bd7fc40435bb079a937334493cf9aa7f33640c5250c55"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-03.jpg",
+      "size": 146329,
+      "sha256": "a6de2f72076fbbe330b0742b015e0f28b40f46294c6468cdecbe2ed563431b8b"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-04.jpg",
+      "size": 157345,
+      "sha256": "aa550871ea1cba9afd190082330f5b51e950566f9f0a1d9e67796f877b1355df"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-05.jpg",
+      "size": 139451,
+      "sha256": "3bf6f4ccfb67aa239e0c632bc3e4555bfb9622fa58ed83a7fda7553e1625f55e"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-06.jpg",
+      "size": 144115,
+      "sha256": "fc2aedd86257acdc26d972f8c0554c9d0ace46d489e2d6ec3cf1bfb52795ccdd"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-07.jpg",
+      "size": 193798,
+      "sha256": "baa710c0898ddc936bb75a58713a9ddde31548f1849a2d71ea2e3b7d5937e7f7"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-08.jpg",
+      "size": 148395,
+      "sha256": "877fe0d5122af2b226c231ac04bd73a524ccae1038366f23cc84636cead0185c"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-09.jpg",
+      "size": 172551,
+      "sha256": "9b04cc5ebe314e2442d885bc1f7780dde0020de75becc2efa5e2dc06048aafc7"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-10.jpg",
+      "size": 204063,
+      "sha256": "b23a3d65a5675b876e348c488409b77ee631464fd171fb4a674f0533adfd68f3"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-11.jpg",
+      "size": 193839,
+      "sha256": "8dfc59d5df930245bc1d52f4b91ebe862dd7d764cac210f059cf319f2e2e3471"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-12.jpg",
+      "size": 163203,
+      "sha256": "25c27ca2b04557c20975a6dc07bc8fade1bed95af94c0a01b3293b6b9d804c6a"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-english/page-13.jpg",
+      "size": 123431,
+      "sha256": "2071b64430169163724c1a5a2096763655217bc9cc79bbe53067275017e6cf8f"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-math/page-1.jpg",
+      "size": 152495,
+      "sha256": "3f8a0a43e5ec4b0c69558e4463ec01061dc583f2ad51ad055d8f280797085ab3"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-math/page-2.jpg",
+      "size": 125031,
+      "sha256": "8f89516cfd0e362d71846b1ac3db15d78e513e19d3a92d233521acc0d55e8706"
+    },
+    {
+      "path": "public/images/past-papers/61-2025-math/page-3.jpg",
+      "size": 87037,
+      "sha256": "e279b92d729ef1c11c42d95259c1ac0fa218bc368003fbd6e91349f3b58cd18f"
+    },
+    {
+      "path": "public/site/css/style.css",
+      "size": 27119,
+      "sha256": "22b525ce359a2744f6a5c5df28d53ea32e5515d9fbfe3e32a04b9613fb76cb21"
+    },
+    {
+      "path": "public/site/favicon.svg",
+      "size": 394,
+      "sha256": "391469e42538b76a354f90984b653f6dc63c47ccac75aceae00b5c981de1545b"
+    },
+    {
+      "path": "public/site/js/main.js",
+      "size": 13372,
+      "sha256": "4ab72e141b0d5037af74201cf28cd890eaca459bf4e5265d2072bc0471a64903"
+    },
+    {
+      "path": "public/site/style.css",
+      "size": 25076,
+      "sha256": "166386c0494defbd805e9ceced7b323e4b3f79e90f5ed78df55795c3b846ea2c"
+    },
+    {
+      "path": "routes/admin-accounts.js",
+      "size": 8304,
+      "sha256": "9a55c896ab809949715f3aa388f24091bbcec5aa8119ea63f847c1b9439bd35d"
+    },
+    {
+      "path": "routes/admin-community.js",
+      "size": 10132,
+      "sha256": "e19c264e9a4e9b0224d50b9db77ecb0a80b87f35489abaf3846788a783f1e20d"
+    },
+    {
+      "path": "routes/admin.js",
+      "size": 2211,
+      "sha256": "eedc8eaf7e74466e35111bf3840737396783ec46730e9941e2f6d0a19bf02934"
+    },
+    {
+      "path": "routes/ads.js",
+      "size": 2473,
+      "sha256": "ca39247725b8abfa07bd0e5cf30164ef7064598883b4524c3f72e54e5e363eeb"
+    },
+    {
+      "path": "routes/auth.js",
+      "size": 5317,
+      "sha256": "fa795aa75de58eec5205ea5497320e41a801ac19ba270cf69aae6020e646cfcc"
+    },
+    {
+      "path": "routes/community-growth.js",
+      "size": 17719,
+      "sha256": "bfb1563738e0116505c14b3089e08d49b0f51c6cdc3e2cd9acb4925a4c4be89a"
+    },
+    {
+      "path": "routes/community-social.js",
+      "size": 27710,
+      "sha256": "926a92997e7d26e707521b43903f94fe10f9d1b302d378f34cf5c7aa79478284"
+    },
+    {
+      "path": "routes/community.js",
+      "size": 39260,
+      "sha256": "26bb9d950c444c06925ff9b9d0f6a4d6b3ff0fb9f9716874de0565cca9c60bcb"
+    },
+    {
+      "path": "routes/course-entry.js",
+      "size": 1715,
+      "sha256": "1258b7616f46bd22b57a09cc0dc69e6d6caca305a6f6838cfb193c5e853b65fd"
+    },
+    {
+      "path": "routes/course-materials.js",
+      "size": 2823,
+      "sha256": "f20a91aeaeb5ebf7ebadec3e960f44fc41c027504d74c983d27da0f58674b4bd"
+    },
+    {
+      "path": "routes/live-admin.js",
+      "size": 20829,
+      "sha256": "857eaa09aea200c767b18507c47c23add015bcc7b91306f1d8391a5930dbad0f"
+    },
+    {
+      "path": "routes/live.js",
+      "size": 25134,
+      "sha256": "09800831b53e17b5406cf42fd4dd8f78ee084f8835e0bc0dcfcb234abff60160"
+    },
+    {
+      "path": "routes/materials.js",
+      "size": 4393,
+      "sha256": "61a04dcf49636f923ca4cc46dbdc016d5b184096354773bb96c47c90dee1cf1a"
+    },
+    {
+      "path": "routes/official-notices.js",
+      "size": 720,
+      "sha256": "1e9632a6881828f0bb2846ae1eebe6a91f76b14a5c849a25840fc5e7ea6222a4"
+    },
+    {
+      "path": "routes/order-refunds.js",
+      "size": 2299,
+      "sha256": "20b59471a0e3db5de424e6c18c5dc53089c78baa00ec22faa50a7ef351657cf0"
+    },
+    {
+      "path": "routes/orders.js",
+      "size": 11940,
+      "sha256": "4938575238f215d9a2857c89cc824d5f22c6d5a1e31966bf3e6cb3c45f2b4ea9"
+    },
+    {
+      "path": "routes/package-view.js",
+      "size": 2535,
+      "sha256": "0e6825607148344490358493b7b7f6604d27fa6a82cc372dd29a823301af19e4"
+    },
+    {
+      "path": "routes/packages.js",
+      "size": 15395,
+      "sha256": "35e441dfe57bd59383c574b7c48aaaacbe49e4e3aa5efc87cfce5f305e5434a4"
+    },
+    {
+      "path": "routes/past-papers.js",
+      "size": 11851,
+      "sha256": "b640250685827b5fe275f57bcda9912b74ad6737e32e5040485e8b7bf9effdef"
+    },
+    {
+      "path": "routes/practice.js",
+      "size": 19752,
+      "sha256": "10c25bba54484717026e73e4259f93313a9e03e8ccb13fabef5a2a7079b2c573"
+    },
+    {
+      "path": "routes/prep-query.js",
+      "size": 4143,
+      "sha256": "c3d69d7c779c7d4bd546d0e91dae307d22cf5bbfa109a4416a1b6f44c73ebaa2"
+    },
+    {
+      "path": "routes/progress-read.js",
+      "size": 1552,
+      "sha256": "7e98c5311af3917d0b6c8538d4f4d49f6824c2bffb049e7ab8e0328d76ff6882"
+    },
+    {
+      "path": "routes/progress.js",
+      "size": 4943,
+      "sha256": "7b9bbea633406108e0c02a7e34e4f4a074cf86f12c35394cfa87442b0ae24b7d"
+    },
+    {
+      "path": "routes/province-content.js",
+      "size": 9861,
+      "sha256": "a12d608548ce6f4d92cad25c042842a7967dd7722d8182a4543017eb7c5847b3"
+    },
+    {
+      "path": "routes/provinces.js",
+      "size": 24190,
+      "sha256": "a21be965202520446d165d85f0de26c0a0ced616b8d6224537522a84814b45f7"
+    },
+    {
+      "path": "routes/questions.js",
+      "size": 4692,
+      "sha256": "4f2a5fd62962bc793bb25c81c5d1bc2ffcd5bf9de9964dc9fd84b9e99bc7bf1a"
+    },
+    {
+      "path": "routes/student-auth.js",
+      "size": 19070,
+      "sha256": "ff9a8492fdb0a8e2b7cb5411f3c9d917c1552faeb86438c7b2c93fb9c3cd5d0b"
+    },
+    {
+      "path": "routes/student.js",
+      "size": 18113,
+      "sha256": "0f9c6599081f343390f3efc2e8ad4d8d851b96e796cde3c7970f7cb7d5b7a95b"
+    },
+    {
+      "path": "routes/support-inquiries.js",
+      "size": 5055,
+      "sha256": "24d6179c7e8b58c499d8c50338d564c2cb5a7ac0454fa9a7c3319004b675d45e"
+    },
+    {
+      "path": "routes/teacher-portal.js",
+      "size": 20955,
+      "sha256": "d5eb99d2db485cb7d27628ef036e641cd2546c73b78ca5e0830744c0b09120fa"
+    },
+    {
+      "path": "routes/teacher.js",
+      "size": 82649,
+      "sha256": "77e3d809d1f4ba57b79a08b7664072304eeadc3f4128ad641a2ffe008c18accc"
+    },
+    {
+      "path": "routes/technical-center.js",
+      "size": 174,
+      "sha256": "9dbd1dda0dee583e9ca9f35a04370b72966e453cd606f2fdfde026ee70b2769f"
+    },
+    {
+      "path": "routes/user-course-grants.js",
+      "size": 3519,
+      "sha256": "6f46ea540ac1aac5f615a35724e69c8b164c39b3b6036c21ff9df114dc7f8905"
+    },
+    {
+      "path": "routes/vocabulary.js",
+      "size": 1649,
+      "sha256": "53a4480c24cc1c2183d4d536d8026b971070f8e02b20ff79644edbd0512896a3"
+    },
+    {
+      "path": "scripts/import-past-papers.js",
+      "size": 1295,
+      "sha256": "ec1e925bc70fbb0958bdcc0b99acccfdaf0ae824e16397aa55b3878d9e075f80"
+    },
+    {
+      "path": "server.js",
+      "size": 42468,
+      "sha256": "6c2bf7d5d7fa60735a56caa528dec6446cce1e95da538a840c2d3ad14b10e217"
+    },
+    {
+      "path": "session-store.js",
+      "size": 793,
+      "sha256": "401efe656e7453648b970f4a078a8fb1dea9043b744483b847ca02d692eb19bf"
+    },
+    {
+      "path": "student/about.ejs",
+      "size": 8995,
+      "sha256": "e9ec9f8859ddedaf910ea8e9712ce991f203827c22fcacb3387e77dc6f34255e"
+    },
+    {
+      "path": "student/contact.ejs",
+      "size": 14872,
+      "sha256": "01defa96259c6eb67b0259ee293f61e4751e888c49aaab552e03b88a0bb02a8d"
+    },
+    {
+      "path": "student/course.ejs",
+      "size": 12013,
+      "sha256": "f54b010e2576b1527729f973c26e06242869ab849dda16de43e86e179c3e2028"
+    },
+    {
+      "path": "student/live-watch.ejs",
+      "size": 24240,
+      "sha256": "6793f6ba69284b112e3ba22294a7f202fefcb1de28cc3672a1d1e2139e2f9422"
+    },
+    {
+      "path": "student/replay-duo.ejs",
+      "size": 21580,
+      "sha256": "cd007d6e61097258fb339e3aff9f13575c730e85ff9a237091942287756e6c17"
+    },
+    {
+      "path": "student/replay.ejs",
+      "size": 12108,
+      "sha256": "bc22927c224ba37b927c86bab2f22fd9ae31cdcfa49a635f1f54ed8f672f605e"
+    },
+    {
+      "path": "student/site.ejs",
+      "size": 13446,
+      "sha256": "102d484642e3131ad9c44eafc0dfedbbd0dd14ad13bba8dcd59779f1f28cce3f"
+    },
+    {
+      "path": "student/vod-replay.ejs",
+      "size": 7454,
+      "sha256": "fe66a83143ae91b733a501447182d207e416eca6c8d0bf71810a5c1a0c1c7420"
+    },
+    {
+      "path": "student/watch.ejs",
+      "size": 11858,
+      "sha256": "dc622cc635526e3b387f451039f883048ab5675774825e15d8b9868da8e1e802"
+    },
+    {
+      "path": "student-auth.js",
+      "size": 8817,
+      "sha256": "f8a688ce41f56f63ad01435e3405e01493e840592728ad7f801588c877d07383"
+    },
+    {
+      "path": "student-home-v4.ejs",
+      "size": 129412,
+      "sha256": "a5b6238f1980ec6edc3f26e706178e1483797179ba66f65613837aa67a6cc007"
+    },
+    {
+      "path": "style.css",
+      "size": 38636,
+      "sha256": "f050bd93752be8cce36a42cd2d4b794cb64dc242a78d0d89dc06ac21ca59ca3d"
+    },
+    {
+      "path": "teacher/live-studio.ejs",
+      "size": 124896,
+      "sha256": "0db2631ced4aac18673b9bd3c58efefc8d3e05f926ddb3a22010164dcb5acf50"
+    },
+    {
+      "path": "teacher/login.ejs",
+      "size": 4558,
+      "sha256": "f91681102438cdf5a6ccc216d87167a291b4b01cfff12663e06210494f29ee43"
+    },
+    {
+      "path": "teacher-catalog.js",
+      "size": 4035,
+      "sha256": "6d498953aa4a9884f8d1cd09dce9b6b98af8f7e77bd24c6bd1e7b1ef2d0771c7"
+    },
+    {
+      "path": "teacher-portal/login.ejs",
+      "size": 4568,
+      "sha256": "f62a1afd78d2e08cd14dc22efc9d6997db0d9ac8de6c133196960da4e7d898e7"
+    },
+    {
+      "path": "teacher-portal/tp-login.ejs",
+      "size": 5428,
+      "sha256": "e9acb461e9d7e72b04972c8726a5df8a75d8b190a619831935c94cd5819ce41b"
+    },
+    {
+      "path": "views/admin-login.ejs",
+      "size": 2359,
+      "sha256": "66467d7aeb05acaadf6dc6b29e78e2b9fa72565334f734ca228775285b9ad1c5"
+    },
+    {
+      "path": "views/admin.ejs",
+      "size": 6439,
+      "sha256": "d52224c028e2b83f6a41a96580eef1cbc0784bfbee0ce4b573052300e5393a58"
+    },
+    {
+      "path": "views/partials/brand-icons.ejs",
+      "size": 1827,
+      "sha256": "6f8ae9c84f93c52f66f242eb39fb430f8191714b15d2e3bff7c558b869ddc85e"
+    },
+    {
+      "path": "views/partials/playback-assets.ejs",
+      "size": 164,
+      "sha256": "15d1b00b11a533235fb305c04a6ae307bbda654647bc975cd2395584631c33aa"
+    },
+    {
+      "path": "views/partials/playback-brand.ejs",
+      "size": 496,
+      "sha256": "37365d7c9443ae4bf3026ce0ff6a90dea8f1d033882b5f533ff628586005111a"
+    },
+    {
+      "path": "views/partials/playback-heading.ejs",
+      "size": 474,
+      "sha256": "5df64d0136f7746f67bdd64f0a33c3bd41063602f7416492e1cf5af3549dd08a"
+    },
+    {
+      "path": "views/partials/resource-preview-assets.ejs",
+      "size": 169,
+      "sha256": "ce8f91a90c146912371f0d575af80478acf1ec2236dce37db68ba7e8c749e9e5"
+    },
+    {
+      "path": "views/partials/student-login-modal.ejs",
+      "size": 4072,
+      "sha256": "11dce5ff82bf12b96e2c64d8101ac55ac3e63b9550e5d263572826b8448139d5"
+    },
+    {
+      "path": "views/partials/student-sms-login.ejs",
+      "size": 1462,
+      "sha256": "237a9b95ab175604f10f3d6f48d6f53ecdb1b62b7e2773b9552a891fde18d372"
+    },
+    {
+      "path": "views/partials/student-viewer-avatar.ejs",
+      "size": 463,
+      "sha256": "b748ac7023cdc50bc4c4de69d967df259414fe026fca13b5ef6bafff0eb1968b"
+    },
+    {
+      "path": "views/student/about.ejs",
+      "size": 9865,
+      "sha256": "4fa4ba35db3f84cd84b784eaf1860a43f0e79ceb2274a79353ab8bb308aa3887"
+    },
+    {
+      "path": "views/student/account-views.ejs",
+      "size": 11383,
+      "sha256": "149fc24859a888fab0bb213bee0945a20125b5518704155ce8583a02f195e7ad"
+    },
+    {
+      "path": "views/student/contact.ejs",
+      "size": 15742,
+      "sha256": "af4eba97d7c5410b06d6d5f6dc61565dec4c9697597d275dc5579f64c346f7c6"
+    },
+    {
+      "path": "views/student/course-entry.ejs",
+      "size": 1522,
+      "sha256": "fd92e6d6fa309ead962786c00f43f254b08e78725d1a7b0c041d5e01f83a2cd5"
+    },
+    {
+      "path": "views/student/course.ejs",
+      "size": 12826,
+      "sha256": "10ae7630441a58e5c9d4a0999996cb1b0bc2a64aa9950e30c942cd1f21c86f4e"
+    },
+    {
+      "path": "views/student/home.ejs",
+      "size": 203725,
+      "sha256": "d26f9e1ee933f3fc3ee8fb76e1a5733e309e2f6cd8cd8546e007aec8e8f4fc2e"
+    },
+    {
+      "path": "views/student/index.ejs",
+      "size": 30879,
+      "sha256": "c0f6e6fccdfdad03052a690c0edddb8081739542fe09a14229d327f4d84e9d38"
+    },
+    {
+      "path": "views/student/learning-courses.ejs",
+      "size": 1730,
+      "sha256": "3766325a312efc7f014ab9ad6d78ed17e9d39cdf6f26a2575ebf8fda65860218"
+    },
+    {
+      "path": "views/student/learning-leaderboard.ejs",
+      "size": 1254,
+      "sha256": "3ec67b00d79d4e4c338e59fde1f9350c06b83c358453df1c3003f62aa97f0bda"
+    },
+    {
+      "path": "views/student/learning-lesson-entry.ejs",
+      "size": 864,
+      "sha256": "54d13380c5433a63df8d215e421a55a3b845b714a4af993cfb2a714676e190cb"
+    },
+    {
+      "path": "views/student/learning-package-content.ejs",
+      "size": 1141,
+      "sha256": "1cef8cb7403829f1ead77be6ac3f897f0c2d6510bca9f1861109b8b948102407"
+    },
+    {
+      "path": "views/student/learning-subjects.ejs",
+      "size": 3153,
+      "sha256": "a7396a338d3e09dca37731da5c95005cb376985f3f23806b7bc3c57f43b741b7"
+    },
+    {
+      "path": "views/student/learning-timetable.ejs",
+      "size": 1634,
+      "sha256": "f777711d06dd3483cf4ea9382b4667eb6ca362e4ce9011bc957f5e123cfb3e2a"
+    },
+    {
+      "path": "views/student/learning-workbench.ejs",
+      "size": 3661,
+      "sha256": "1257ee738beb8097f6416bf252961733d6ce06297987a80cb10d3211c60113a6"
+    },
+    {
+      "path": "views/student/live-watch.ejs",
+      "size": 16973,
+      "sha256": "7df4453800e618e0fa0b5f0e4f05b6c058ceb20e40938ddf44115ecddda71d59"
+    },
+    {
+      "path": "views/student/materials.ejs",
+      "size": 2082,
+      "sha256": "8d6af5108f79f7a8ec6101f4adb03bc025edbb48fb6265bdf9b3edd20fb8da2b"
+    },
+    {
+      "path": "views/student/official-notice.ejs",
+      "size": 1177,
+      "sha256": "cdcdaefe737532de15452afd5cf40ec6c36d47c275a798c9b977fca34780c42e"
+    },
+    {
+      "path": "views/student/order-view.ejs",
+      "size": 2051,
+      "sha256": "2d3371bf2392d52fda847284950cdd3db92179cbeccb46a8d6de55b56175df3b"
+    },
+    {
+      "path": "views/student/orders.ejs",
+      "size": 4445,
+      "sha256": "a8ead068c8f04546a9b91867cc501d36693eef8130b76f88b96cb288f0535621"
+    },
+    {
+      "path": "views/student/package.ejs",
+      "size": 17749,
+      "sha256": "61e6e09511c87f22f25320637c6a879af29ad4e43b50c601eb9848b705acf557"
+    },
+    {
+      "path": "views/student/policy.ejs",
+      "size": 10022,
+      "sha256": "6d55c5a39e06a5268a30f442f368e349e0d88a4807aec26f3473d48692cf58be"
+    },
+    {
+      "path": "views/student/privacy-policy.ejs",
+      "size": 4264,
+      "sha256": "42291c2dec23eeb3876fb3c96792a9a24b8d376c59f197fef7261b2e013f8761"
+    },
+    {
+      "path": "views/student/province.ejs",
+      "size": 9578,
+      "sha256": "c9477f1de7613048a713a9f70e52d1188ebdc040100bd79b37dc451a077300c7"
+    },
+    {
+      "path": "views/student/purchase-notice-styles.ejs",
+      "size": 1274,
+      "sha256": "a9e535e5e0e15410b78ffadcd71f8cb1074d4ea3a679d80d8fd7b7cfba87d94c"
+    },
+    {
+      "path": "views/student/purchase-notice.ejs",
+      "size": 1995,
+      "sha256": "7b336e95b5c29cf0ff1abece113490d1bc45fb1a2e1d6c786110ac39a57072af"
+    },
+    {
+      "path": "views/student/refund-policy.ejs",
+      "size": 7352,
+      "sha256": "58b4fc86421eb72fa8b98519e891be860cfa93724d914ee900bcaf1c7a3faa82"
+    },
+    {
+      "path": "views/student/replay-duo.ejs",
+      "size": 15423,
+      "sha256": "ad1357ad481490a3ca4da4a629418fd39d039e051f8f1e85f6029b84446353bd"
+    },
+    {
+      "path": "views/student/service-agreement.ejs",
+      "size": 5225,
+      "sha256": "ece0459a1163a38750e29f29c2c291e9691a8b70b8b90e89ebf22b3a3978b030"
+    },
+    {
+      "path": "views/student/site.ejs",
+      "size": 14316,
+      "sha256": "6d8217d6e6fb29c9dfd9fd11aafcec0890877c4d38ddfed1503aa51b63d6d3b2"
+    },
+    {
+      "path": "views/student/student.js",
+      "size": 5321,
+      "sha256": "2c9cdc028f01abc942f45fe5857a40103543f443b6aec4fb1f4f46f69ff438a8"
+    },
+    {
+      "path": "views/student/user-agreement.ejs",
+      "size": 8050,
+      "sha256": "f8eb10717a2aa88a478a0f60dc737e675be217181738442c1388ab6f7b74faa8"
+    },
+    {
+      "path": "views/student/vod-replay.ejs",
+      "size": 7326,
+      "sha256": "ea031df899c3f74a0d4dff454be64ecab365a4a810a81bfcebd18267618be1e6"
+    },
+    {
+      "path": "views/student/watch.ejs",
+      "size": 11774,
+      "sha256": "166e3a10f2e9b07227d09a1f4eefc58db653b0c2e057a695c78dd534e26ec4c4"
+    },
+    {
+      "path": "views/student-home-v4.ejs",
+      "size": 127672,
+      "sha256": "a5aa42579a1da3c3515d97b4ee1cc8243d1a21f0b96bf338ed46831fac94c695"
+    },
+    {
+      "path": "views/teacher/account-dashboard.ejs",
+      "size": 1053,
+      "sha256": "1796c9423dc5c2522bb6ff16b9ff9608a1b8241b20f812da1c3873cff6fbbe00"
+    },
+    {
+      "path": "views/teacher/accounts.ejs",
+      "size": 16148,
+      "sha256": "df65c4d9a31e3311f0eafc1097b94e266be7caeeed063baf408779947de7d45c"
+    },
+    {
+      "path": "views/teacher/ads.ejs",
+      "size": 6256,
+      "sha256": "0d0ac80611e7408b60088969cdd626dfcfb10dcf69475cb994c74dde53e90ed8"
+    },
+    {
+      "path": "views/teacher/assistant-form.ejs",
+      "size": 2394,
+      "sha256": "cae11aff28ca9994c213d5bb1e819ae8e5bb83578268b2f99286f91a60ae88b5"
+    },
+    {
+      "path": "views/teacher/assistants.ejs",
+      "size": 3307,
+      "sha256": "8ecb2ca4971ae425434f6beced81eb3c641ce53ff776742e67f3d582f340890e"
+    },
+    {
+      "path": "views/teacher/change-password.ejs",
+      "size": 1683,
+      "sha256": "4a3039fb98ce2d1d4a26fbf046b6dfcfd68198a7ba2fd6ef71b06fb77a37cdd5"
+    },
+    {
+      "path": "views/teacher/community.ejs",
+      "size": 8627,
+      "sha256": "d5250803a6d9c1ee5a0ec04e60e226647cff2a70edd7d57dd9b7f66507b6f15f"
+    },
+    {
+      "path": "views/teacher/course-catalog.ejs",
+      "size": 2555,
+      "sha256": "ad157392fd68599b99296ed2ee353d97b7dec62b34ea56f8626e88dd32be09ea"
+    },
+    {
+      "path": "views/teacher/course-detail.ejs",
+      "size": 7044,
+      "sha256": "cd76180ce2d8c340d263308cc4642b87b2442f123490492dfc37e31cd2e23f01"
+    },
+    {
+      "path": "views/teacher/course-form.ejs",
+      "size": 2223,
+      "sha256": "e764a41e1a0282af53090a2e4c27973861fe1db9afd9992edc25e878cd91817b"
+    },
+    {
+      "path": "views/teacher/course-materials-detail.ejs",
+      "size": 2966,
+      "sha256": "2ea81b9c2930052f68a05f793fe1b39adb538ec820acb992a06c9a9514b1124d"
+    },
+    {
+      "path": "views/teacher/course-materials.ejs",
+      "size": 1632,
+      "sha256": "b109ec8affb22ba5585e4522b2f673db08c5518eaca0e64315169a7936d6a681"
+    },
+    {
+      "path": "views/teacher/course-package-step.ejs",
+      "size": 61590,
+      "sha256": "dab71dd4971005a750ff58cbddc6ac44e40335816774f78211da4d4bd5ee1f26"
+    },
+    {
+      "path": "views/teacher/course-plan.ejs",
+      "size": 17565,
+      "sha256": "03e9299cfba72ce866e2d44ae73941fa4ddb26b83382126cfebf3a5f70b26fa2"
+    },
+    {
+      "path": "views/teacher/course-scheduler.ejs",
+      "size": 40903,
+      "sha256": "3cc0e88758e995b351916a23f7ad5e49449804af8ff4b11fcfe30a22408017cd"
+    },
+    {
+      "path": "views/teacher/course-series.ejs",
+      "size": 52841,
+      "sha256": "c7e0266d0a8dcc5e1dfa2552969803aba5772ad3722f5536c90fb647196b4883"
+    },
+    {
+      "path": "views/teacher/courses.ejs",
+      "size": 81861,
+      "sha256": "8873241d588e6e4f42b799db88d942a5eba88f04fe370b3575dd82d39c2d4803"
+    },
+    {
+      "path": "views/teacher/dashboard.ejs",
+      "size": 882,
+      "sha256": "2abc9555edd8a6b67d6aa7ffefdc681fb31a552418e3282224235aaaa9f9b884"
+    },
+    {
+      "path": "views/teacher/lesson-form.ejs",
+      "size": 2522,
+      "sha256": "42d8c0e1930f0ea652e0966268f32620232f66099344f62a9d1c38a60894baf3"
+    },
+    {
+      "path": "views/teacher/live-manage-form.ejs",
+      "size": 3481,
+      "sha256": "918aea4aefeaa2bdbeab1661b2b84b0bf4a26d905d8ea794bf05e2a0f4f22122"
+    },
+    {
+      "path": "views/teacher/live-manage.ejs",
+      "size": 15651,
+      "sha256": "bc1a8bab0e7b935357074280c61b073827bf9fd291f835e7238bbb9196986c44"
+    },
+    {
+      "path": "views/teacher/live-replay-form.ejs",
+      "size": 2006,
+      "sha256": "5b2b5bc542660a6b0bf90632886ec16e3af1c94bf72bbe51a0cbd523748a8ccb"
+    },
+    {
+      "path": "views/teacher/live-replay.ejs",
+      "size": 18272,
+      "sha256": "25c3eccd17a473761557aae20aa3746a41fee1f47b1561c85c6b09e9bc0af8c3"
+    },
+    {
+      "path": "views/teacher/live-studio.ejs",
+      "size": 122759,
+      "sha256": "b65796f1ad3ac3a80df1a98069ddcfbc101a162af7d32f70ff2e5b2bef9c1684"
+    },
+    {
+      "path": "views/teacher/login.ejs",
+      "size": 4001,
+      "sha256": "f786bb92873677128ca6bc05f1fa618e70c62d522c8ab1f743b4a59e034aa090"
+    },
+    {
+      "path": "views/teacher/logistics-form.ejs",
+      "size": 11136,
+      "sha256": "c3b449f9f14fe2a349994ba5a04f317352f75c60b0b033e3ab913ac7b3466fed"
+    },
+    {
+      "path": "views/teacher/logistics.ejs",
+      "size": 5202,
+      "sha256": "abf8076b54cafc0ba1f18ef330b715bf32f368a866fd9a0bf06879d4febb0338"
+    },
+    {
+      "path": "views/teacher/order-refunds.ejs",
+      "size": 4434,
+      "sha256": "44088dd130e90502280eafef667f2e60bc4da76be182c80bb606138ab6b9aabb"
+    },
+    {
+      "path": "views/teacher/orders-form.ejs",
+      "size": 6584,
+      "sha256": "f063df08e7dc97f14485496a832ef5a9fa39598444c20d8d8cade9dfb4c05ed4"
+    },
+    {
+      "path": "views/teacher/orders.ejs",
+      "size": 10630,
+      "sha256": "0b6985732a92d3a08d5e0b4affd3a6c7c670354c1b0a50b3be56344dd2ebc979"
+    },
+    {
+      "path": "views/teacher/package-detail.ejs",
+      "size": 8088,
+      "sha256": "2400c097adf120eefbea44af425fc5ea3f93b01094e37a9890e4c5d013b63e2f"
+    },
+    {
+      "path": "views/teacher/package-form.ejs",
+      "size": 3102,
+      "sha256": "8ac1ce3c82af1e0137e7fee872ae57a31bc8b737da4cc98ecbb0d46aef862094"
+    },
+    {
+      "path": "views/teacher/packages.ejs",
+      "size": 2534,
+      "sha256": "86d581ff2ba254d531c948bc27572ccdfcff260e8ce77efb58f835c25710b0f1"
+    },
+    {
+      "path": "views/teacher/partials/business-overview.ejs",
+      "size": 9058,
+      "sha256": "422ca6de8946abe9be551827cae004df0e406401b9deea12d7225ee0f304b7b3"
+    },
+    {
+      "path": "views/teacher/partials/core-styles.ejs",
+      "size": 244,
+      "sha256": "6fc632276b40def1f76eb6631a6a5422a72182907be6e90f1806916fc9bda7e3"
+    },
+    {
+      "path": "views/teacher/partials/header.ejs",
+      "size": 6546,
+      "sha256": "05fba340a3e2b5dc34234eeb6e100f021494ff491fa74aa70257361913071515"
+    },
+    {
+      "path": "views/teacher/partials/pagination.ejs",
+      "size": 803,
+      "sha256": "546de522a7dd0a4e9272d7aab8dec416a77c8277bff254a135dc9295c75cfbf9"
+    },
+    {
+      "path": "views/teacher/partials/registration-tabs.ejs",
+      "size": 500,
+      "sha256": "04e4b76d10ec6a09ff2a8fd2f89f2cc7906f8fc4116eb06482129ce395fe7048"
+    },
+    {
+      "path": "views/teacher/partials/sidebar.ejs",
+      "size": 10077,
+      "sha256": "83467d54797adbe33de1e3a9c1d5e00039ab7f25fc1ca505238c7fed3f1ae4a8"
+    },
+    {
+      "path": "views/teacher/partials/table-pagination.ejs",
+      "size": 2879,
+      "sha256": "937f3e718312d9808c9da9bc8cb1b42e0ea2c15d538291cb29aa239e4a5dbe77"
+    },
+    {
+      "path": "views/teacher/prep-query.ejs",
+      "size": 6866,
+      "sha256": "c7cc917ec552fa8bdb9931579f022f423e5e4c304c3d73b0f76ab6ddbcad6909"
+    },
+    {
+      "path": "views/teacher/province-content.ejs",
+      "size": 15924,
+      "sha256": "34cd43bc9f42d152d9bcbe2f2c4af6e9aee7e4ad14fdbaced5e25c35d2cd6dbe"
+    },
+    {
+      "path": "views/teacher/province-detail.ejs",
+      "size": 5474,
+      "sha256": "36534d00e34809579bd5bb7e5a48b93b053e76b5560935852f871d0ec88ffc07"
+    },
+    {
+      "path": "views/teacher/province-form.ejs",
+      "size": 35882,
+      "sha256": "4c4da70f9a53adfceb27eb07ed8fa5a7b222611b740f05b1527152090975573a"
+    },
+    {
+      "path": "views/teacher/provinces.ejs",
+      "size": 4630,
+      "sha256": "4894daba15d275a090d99b0362daaa126586a9bd87b1b97960aff4652918f5b0"
+    },
+    {
+      "path": "views/teacher/qa-detail.ejs",
+      "size": 2897,
+      "sha256": "9a051f41470be80a52c229d39a349d2f52c24858b281599eb7096ef88c542a8b"
+    },
+    {
+      "path": "views/teacher/qa.ejs",
+      "size": 3535,
+      "sha256": "ee16c0b6ccc341054a7287cea2e0ec32843dbaac9552514897f31d30c0be1427"
+    },
+    {
+      "path": "views/teacher/questions.ejs",
+      "size": 4652,
+      "sha256": "e5c6ddcc9b4eeaaa07d1f4911617f350c0594721800669494af0e1991380fdca"
+    },
+    {
+      "path": "views/teacher/registrations.ejs",
+      "size": 15149,
+      "sha256": "e4dd37ec055b08f5e4bdaaac641789acbe7352ba5e7231b5266fb4260914800f"
+    },
+    {
+      "path": "views/teacher/replay-duo.ejs",
+      "size": 20255,
+      "sha256": "402af461a5aa90d393b9e785a52dd2ee68ef8edaaaf7ab6fba514f1614120a79"
+    },
+    {
+      "path": "views/teacher/research-form.ejs",
+      "size": 5081,
+      "sha256": "b8512c69298842faba5af866f1eb5696cc46c381c27a6a55b682140764984961"
+    },
+    {
+      "path": "views/teacher/research.ejs",
+      "size": 7482,
+      "sha256": "8822256caff6203d92ac782957b6976fb8869a2992f86c69c33f74040053a50f"
+    },
+    {
+      "path": "views/teacher/schedule-overview.ejs",
+      "size": 9565,
+      "sha256": "bd3203c0e6d1edb0b28948c66e50efb1d1b8c64f6577e38344d7dbb23fafe4df"
+    },
+    {
+      "path": "views/teacher/staff-detail.ejs",
+      "size": 3810,
+      "sha256": "cec82beaea17069474079f08a5f65b87bf647d8bf7679b5679ae467a1768dcb4"
+    },
+    {
+      "path": "views/teacher/staff-form.ejs",
+      "size": 16742,
+      "sha256": "838e22f4131fcd86348722c9f793102d1eaedc2c6c05c7882b4294dd8ddaf9f4"
+    },
+    {
+      "path": "views/teacher/staff.ejs",
+      "size": 5982,
+      "sha256": "4006c0f1fdd8d4f48b758ee113ab62f0fd9520b50237f07bc3c1f1800cc35d47"
+    },
+    {
+      "path": "views/teacher/student-detail.ejs",
+      "size": 19007,
+      "sha256": "887fbaf9133c52aec30ca51f09c5ae7bba2bb9a196060e1d41a41bdceb0dff22"
+    },
+    {
+      "path": "views/teacher/students.ejs",
+      "size": 8529,
+      "sha256": "d3d527ad38a9c6153f35cdd41dbeac916ee084616ba30b1323aa3da51532d9bf"
+    },
+    {
+      "path": "views/teacher/support-chat.ejs",
+      "size": 3489,
+      "sha256": "4047788e7a49359571cf37be76993c1b0a2d82da5c42d6ae6d242e0c3438818b"
+    },
+    {
+      "path": "views/teacher/support-inquiries.ejs",
+      "size": 2337,
+      "sha256": "37e8e757316c91d6a7ea62086dbe8109033ec51093a2564d1332dc4ff6c8e5f0"
+    },
+    {
+      "path": "views/teacher/teaching-room.ejs",
+      "size": 16107,
+      "sha256": "319f4448271da8fe970661b78d1df55e2b2229d2142af6759bb1d9407a157034"
+    },
+    {
+      "path": "views/teacher/technical-center.ejs",
+      "size": 1126,
+      "sha256": "f84a590180ad5de852fd49992e4c34a0763327d3822efcc444bb7920853240f8"
+    },
+    {
+      "path": "views/teacher/upload-materials.ejs",
+      "size": 2489,
+      "sha256": "67558b7d7379e2bf925dce556f0d1c59cd38f34824a8c45be5d65c4da6db1060"
+    },
+    {
+      "path": "views/teacher/user-course-grants.ejs",
+      "size": 2812,
+      "sha256": "0e084c2fce3f52bbc49b9f47d06492356c02bed489653cb23fefe1de97f82897"
+    },
+    {
+      "path": "views/teacher/user-form.ejs",
+      "size": 5630,
+      "sha256": "82bcf46b1f717939f8aea665a7ece997b4922e86b68fe6fd696dd8df0f8091f7"
+    },
+    {
+      "path": "views/teacher-portal/calendar.ejs",
+      "size": 20652,
+      "sha256": "4c44873f2b338151a0c478c557051027e2f65c495ecc57521e03cbc899cca45d"
+    },
+    {
+      "path": "views/teacher-portal/dashboard.ejs",
+      "size": 20518,
+      "sha256": "4a2917c993f61214fc0cb23a85de71572fe854e0f2c79de28ebda37da236a5e9"
+    },
+    {
+      "path": "views/teacher-portal/home.ejs",
+      "size": 17882,
+      "sha256": "3b908dcf58c451dcea0d2e3d4eacfb3c3635cc1f3ff4683ac8d852e79414018f"
+    },
+    {
+      "path": "views/teacher-portal/login.ejs",
+      "size": 4017,
+      "sha256": "966e5b33fb8734b37bd4efa3ed15c9a5243de74bd8594a52ce48cb23bdaba837"
+    },
+    {
+      "path": "views/teacher-portal/partials/course-legend.ejs",
+      "size": 648,
+      "sha256": "03a6b83e1fee8a5dd1427b31105e4ba9aa31b84d079913e217c559c08bcf5dcd"
+    },
+    {
+      "path": "views/teacher-portal/partials/header.ejs",
+      "size": 2271,
+      "sha256": "036c941e0c450a9065b6e37738f343946f450a86472aa8433c27e9070cf4c536"
+    },
+    {
+      "path": "views/teacher-portal/partials/lesson-actions.ejs",
+      "size": 904,
+      "sha256": "ff32012868c2fae8d77801cd7a3603a1159e8891816c9f2da9516d6ecc7e22d6"
+    },
+    {
+      "path": "views/teacher-portal/partials/sidebar.ejs",
+      "size": 1961,
+      "sha256": "c76b5ae549916ab9dfa7a5107295218a2045615198b4d1ad3957885d5efbb0fe"
+    },
+    {
+      "path": "views/teacher-portal/partials/week-day.ejs",
+      "size": 1002,
+      "sha256": "09c29a4f88cc44ba5586c102bf7a508e27526e9799411ab773b705394ffd05a1"
+    },
+    {
+      "path": "views/teacher-portal/profile.ejs",
+      "size": 7009,
+      "sha256": "58b890d2a6514c03ce709f2a044740a25ca3b323bf753e8bbc4d76a401a074d2"
+    },
+    {
+      "path": "views/teacher-portal/tp-dashboard.ejs",
+      "size": 5593,
+      "sha256": "42f967e1ca369417c793398fec47d45c5010b27076e25439efedf3a49c993a08"
+    },
+    {
+      "path": "views/teacher-portal/tp-login.ejs",
+      "size": 4497,
+      "sha256": "ab63eb825a593f98817ca622f79da05a9029d0de400aa1de27abf1563a511174"
+    },
+    {
+      "path": "vod.js",
+      "size": 1123,
+      "sha256": "255aa9289d4028533f50b99dc3586bf6f2d602f2c41703194f3c7d3890cb744f"
+    }
+  ],
+  "application_package_version": "0.19.0",
+  "file_count": 797,
+  "supersedes_scope": "stable-20261205-ui was a six-file UI-only snapshot; this captures the deployed application and built-in static assets"
+}
