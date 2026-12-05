@@ -1,0 +1,33 @@
+{
+  "version": "stable-20261205-ui",
+  "date": "2026-12-05",
+  "type": "production-ui-snapshot",
+  "previous_draft": "ui-20261205-fixed",
+  "scope": "课程封面、倒计时、首页字体及搜索图标声明；六个相关模板与样式文件，并非全站源码备份",
+  "files": [
+    {
+      "path": "public/css/course-detail-palette.css",
+      "sha256": "a88175ab53c564a8bc17a3682ac0e97895e5bc31aad14329985f66237307d2f8"
+    },
+    {
+      "path": "public/css/home-content-type.css",
+      "sha256": "5629de1a6421d80df1aa730ae3f98d381cfa97cc0bbec71c5714ff8fd44507cf"
+    },
+    {
+      "path": "public/css/home-side-panels.css",
+      "sha256": "3b2063c85563d560630850075e89ccd5038494fe5d244e396501518433a6fe3a"
+    },
+    {
+      "path": "public/css/typography-standard.css",
+      "sha256": "7987a38970b84766c488682e89696ceef6f094d9fd232db4417c54f82bca2d92"
+    },
+    {
+      "path": "views/partials/brand-icons.ejs",
+      "sha256": "6f8ae9c84f93c52f66f242eb39fb430f8191714b15d2e3bff7c558b869ddc85e"
+    },
+    {
+      "path": "views/student/home.ejs",
+      "sha256": "d26f9e1ee933f3fc3ee8fb76e1a5733e309e2f6cd8cd8546e007aec8e8f4fc2e"
+    }
+  ]
+}
